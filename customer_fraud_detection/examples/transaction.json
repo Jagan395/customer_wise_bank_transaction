@@ -1,0 +1,11 @@
+{
+  "customer_id": "customer_0009",
+  "transaction_id": "TXN10001",
+  "transaction_amount_inr": 85000,
+  "transaction_type": "UPI",
+  "transaction_timestamp": "2026-04-01T10:30:00+05:30",
+  "merchant_category": "Electronics",
+  "counterparty": "CITY ELECTRONICS",
+  "device_id": "DEVICE001",
+  "city": "Hyderabad"
+}

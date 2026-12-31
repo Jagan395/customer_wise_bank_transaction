@@ -1,0 +1,651 @@
+customer_file,customer_id,selection_batch,data_suitability,behaviour_group,transactions,active_days,final_suitability_score,synthetic_artifact_score,weakest_area,median_amount,upi_share
+customer_0009,CUST_02DMK25XJX,first_250,High,Everyday UPI with monthly organisation credit (salary-like),2226,688,91.97,0.0,temporal richness,100.0,0.859
+customer_0010,CUST_02GA06STAS,first_250,High,"Very active UPI, receives more than pays",2786,702,93.97,0.0,temporal richness,300.0,0.802
+customer_0023,CUST_06AVZH498T,added_400,Medium,"Everyday UPI spenders, no regular organisation credit",1595,609,89.92,0.0,temporal richness,168.5,0.717
+customer_0034,CUST_09ACFG96CM,first_250,High,"Very active UPI, receives more than pays",2134,675,91.68,0.0,temporal richness,103.0,0.866
+customer_0038,CUST_0AVHT90R5Y,first_250,Medium,"Cash and AePS users, little UPI",1231,590,84.29,6.59,history sufficiency,287.0,0.457
+customer_0049,CUST_0DX574TZ3A,added_400,High,"Everyday UPI spenders, no regular organisation credit",2053,632,89.69,0.0,temporal richness,90.0,0.862
+customer_0051,CUST_0EF0RWDV9H,added_400,High,"Very active UPI, receives more than pays",4270,725,87.7,8.84,temporal richness,250.0,0.894
+customer_0058,CUST_0G73BXK81P,first_250,High,"High-value, bank-transfer mix",1735,649,86.16,9.41,temporal richness,500.0,0.821
+customer_0064,CUST_0H1T6600D2,added_400,High,Everyday UPI with monthly organisation credit (salary-like),3087,710,92.31,0.0,temporal richness,100.0,0.835
+customer_0066,CUST_0HCMFDZFWS,added_400,High,Everyday UPI with monthly organisation credit (salary-like),2556,705,93.17,0.0,temporal richness,100.0,0.873
+customer_0069,CUST_0JGDE3J0VQ,first_250,High,Everyday UPI with monthly organisation credit (salary-like),2919,699,93.78,0.0,temporal richness,71.0,0.749
+customer_0070,CUST_0JH3RVY29M,first_250,High,"High-value, bank-transfer mix",1530,619,88.83,0.0,temporal richness,300.0,0.757
+customer_0071,CUST_0JPFA2Y9AW,added_400,High,Everyday UPI with monthly organisation credit (salary-like),4395,720,90.91,0.0,temporal richness,54.0,0.85
+customer_0082,CUST_0Q7EKM846M,first_250,High,"Everyday UPI spenders, no regular organisation credit",1751,606,92.46,0.0,temporal richness,90.0,0.776
+customer_0088,CUST_0RC2F282F1,added_400,Medium,"Very active UPI, receives more than pays",3642,725,85.98,10.35,temporal richness,150.0,0.872
+customer_0089,CUST_0RHM836S0K,first_250,High,"Everyday UPI spenders, no regular organisation credit",2113,655,92.17,2.6,temporal richness,80.0,0.881
+customer_0093,CUST_0T5VH5JHQD,added_400,Medium,"Very active UPI, receives more than pays",2156,685,87.78,5.01,temporal richness,483.0,0.878
+customer_0097,CUST_0TZ2TRCS7C,added_400,High,Everyday UPI with monthly organisation credit (salary-like),2857,704,90.23,0.0,temporal richness,100.0,0.828
+customer_0099,CUST_0VNJM86Y6E,first_250,Medium,"Mostly receives money, larger amounts (small trader-like)",1242,498,81.76,0.0,history sufficiency,288.0,0.839
+customer_0100,CUST_0VQD25ESAG,added_400,Medium,"Very active UPI, receives more than pays",2194,691,88.3,24.66,temporal richness,288.0,0.812
+customer_0109,CUST_0YBQAG51AK,added_400,High,Everyday UPI with monthly organisation credit (salary-like),1903,673,90.83,0.0,temporal richness,100.0,0.844
+customer_0111,CUST_0YZFEPB77X,added_400,High,"Very active UPI, receives more than pays",1725,655,87.79,0.0,temporal richness,300.0,0.868
+customer_0113,CUST_0ZHQKA0TRC,added_400,High,"Everyday UPI spenders, no regular organisation credit",3081,680,90.11,0.0,temporal richness,52.0,0.82
+customer_0117,CUST_10FYBQ01PE,added_400,High,Everyday UPI with monthly organisation credit (salary-like),2082,684,92.78,0.0,temporal richness,100.0,0.826
+customer_0120,CUST_11KRABRYXZ,first_250,High,Everyday UPI with monthly organisation credit (salary-like),2439,705,94.25,2.24,temporal richness,150.0,0.858
+customer_0121,CUST_11YN3E0BR1,added_400,High,Everyday UPI with monthly organisation credit (salary-like),3382,714,90.34,1.61,temporal richness,100.0,0.833
+customer_0122,CUST_129VH9X9MH,added_400,High,Everyday UPI with monthly organisation credit (salary-like),3076,708,92.03,1.79,temporal richness,150.0,0.812
+customer_0129,CUST_143GS0RPNQ,first_250,High,Everyday UPI with monthly organisation credit (salary-like),1951,681,93.78,2.57,temporal richness,100.0,0.803
+customer_0137,CUST_15ZXFH4GM2,first_250,Medium,"High-value, bank-transfer mix",2063,688,86.39,26.29,temporal richness,500.0,0.815
+customer_0140,CUST_182CJKBQY9,added_400,Low,"Very active UPI, receives more than pays",3905,726,86.77,34.75,low artifacts,560.0,0.858
+customer_0160,CUST_1GKZFG5NT4,added_400,Medium,"Cash and AePS users, little UPI",2220,691,83.03,21.49,transaction diversity,1000.0,0.008
+customer_0165,CUST_1HZWRFCXP7,first_250,High,"Very active UPI, receives more than pays",2359,694,90.61,2.73,temporal richness,360.0,0.873
+customer_0170,CUST_1KGB1T4TPC,added_400,High,"Everyday UPI spenders, no regular organisation credit",1649,606,91.36,0.0,temporal richness,100.0,0.842
+customer_0171,CUST_1KJR54ND2K,added_400,Medium,Everyday UPI with monthly organisation credit (salary-like),1151,550,86.92,9.38,history sufficiency,600.0,0.691
+customer_0172,CUST_1KTKWM6XVF,first_250,Medium,"High-value, bank-transfer mix",1293,594,82.7,14.34,temporal richness,239.45,0.73
+customer_0173,CUST_1M87M6XRD8,added_400,High,Everyday UPI with monthly organisation credit (salary-like),2022,682,92.35,2.68,temporal richness,180.0,0.74
+customer_0174,CUST_1MJF1F090T,added_400,Medium,"Very active UPI, receives more than pays",1973,688,83.84,20.08,temporal richness,250.0,0.832
+customer_0178,CUST_1NDW6QTY2E,first_250,High,"Very active UPI, receives more than pays",3330,718,91.2,0.0,temporal richness,147.0,0.855
+customer_0185,CUST_1QW73RZ0RR,added_400,High,"Everyday UPI spenders, no regular organisation credit",4038,693,89.59,0.0,temporal richness,63.0,0.83
+customer_0203,CUST_20WAPG35DH,added_400,High,"Everyday UPI spenders, no regular organisation credit",2940,672,90.93,5.0,temporal richness,100.0,0.768
+customer_0217,CUST_246E78PV2D,added_400,High,"Everyday UPI spenders, no regular organisation credit",3201,687,92.97,0.0,temporal richness,81.0,0.868
+customer_0224,CUST_26WPPA7KD7,added_400,High,Everyday UPI with monthly organisation credit (salary-like),3306,720,92.33,1.66,temporal richness,120.0,0.777
+customer_0226,CUST_27S0QTGBJF,added_400,High,"Everyday UPI spenders, no regular organisation credit",2922,657,92.02,0.0,temporal richness,100.0,0.892
+customer_0239,CUST_2C4K1J8G6M,added_400,High,Everyday UPI with monthly organisation credit (salary-like),2431,694,90.0,0.0,temporal richness,140.0,0.737
+customer_0240,CUST_2CNDQGHVVG,added_400,High,Everyday UPI with monthly organisation credit (salary-like),4314,727,91.09,3.79,temporal richness,100.0,0.832
+customer_0247,CUST_2DRS98HHBG,added_400,High,"Everyday UPI spenders, no regular organisation credit",2287,643,90.02,0.0,temporal richness,70.0,0.894
+customer_0253,CUST_2FAVVPXY4X,first_250,Medium,"Mostly receives money, larger amounts (small trader-like)",1870,657,83.17,11.58,temporal richness,220.5,0.86
+customer_0262,CUST_2HP85644NN,added_400,High,"Everyday UPI spenders, no regular organisation credit",2355,534,90.65,0.0,temporal richness,100.0,0.863
+customer_0267,CUST_2JR6M5EKVP,first_250,High,Everyday UPI with monthly organisation credit (salary-like),2836,711,93.84,1.94,temporal richness,200.0,0.858
+customer_0269,CUST_2K38D5WKSP,first_250,Medium,"Very active UPI, receives more than pays",3455,721,90.83,20.59,temporal richness,200.0,0.8
+customer_0272,CUST_2MF04P0JBE,added_400,High,"Everyday UPI spenders, no regular organisation credit",2005,662,91.56,0.0,temporal richness,73.0,0.843
+customer_0275,CUST_2NDCJVVBZM,first_250,High,"Everyday UPI spenders, no regular organisation credit",1848,628,93.29,0.0,temporal richness,80.0,0.884
+customer_0279,CUST_2P9J624N7W,added_400,High,"Everyday UPI spenders, no regular organisation credit",3817,695,90.1,6.51,temporal richness,63.0,0.851
+customer_0282,CUST_2PX7A7BJA6,added_400,High,Everyday UPI with monthly organisation credit (salary-like),1797,666,89.81,0.0,temporal richness,80.0,0.73
+customer_0285,CUST_2QGB7YCBDF,added_400,Medium,"Everyday UPI spenders, no regular organisation credit",1531,577,87.64,0.0,temporal richness,100.0,0.851
+customer_0290,CUST_2S41FWR9FE,added_400,High,Everyday UPI with monthly organisation credit (salary-like),3627,717,93.76,1.54,temporal richness,100.0,0.766
+customer_0292,CUST_2SS06Z4N1N,added_400,High,"Everyday UPI spenders, no regular organisation credit",2159,637,90.24,0.0,temporal richness,100.0,0.834
+customer_0293,CUST_2T5N5AQTK2,added_400,High,Everyday UPI with monthly organisation credit (salary-like),1574,630,90.02,0.0,temporal richness,150.0,0.807
+customer_0304,CUST_2ZJ9HM68HT,added_400,High,"Everyday UPI spenders, no regular organisation credit",3769,694,92.68,0.0,temporal richness,100.0,0.847
+customer_0317,CUST_339WWKBDEH,added_400,Medium,"Mostly receives money, larger amounts (small trader-like)",2291,694,80.79,11.79,temporal richness,250.0,0.814
+customer_0320,CUST_33ZZNG9PW9,added_400,Medium,"Very active UPI, receives more than pays",3855,728,86.94,8.38,temporal richness,250.0,0.845
+customer_0325,CUST_34JRR86VTX,first_250,High,"Very active UPI, receives more than pays",2350,696,91.63,4.61,temporal richness,250.0,0.842
+customer_0328,CUST_365R0A88YD,first_250,High,"Everyday UPI spenders, no regular organisation credit",4907,711,95.66,0.0,temporal richness,70.0,0.878
+customer_0334,CUST_3854V3331V,added_400,High,Everyday UPI with monthly organisation credit (salary-like),3649,726,89.61,0.0,temporal richness,89.0,0.764
+customer_0335,CUST_389H87SHWA,first_250,High,"Very active UPI, receives more than pays",2879,712,90.6,1.87,temporal richness,150.0,0.86
+customer_0336,CUST_38QF5ZPQ8C,added_400,Medium,"Everyday UPI spenders, no regular organisation credit",1329,551,87.77,0.0,history sufficiency,50.0,0.812
+customer_0337,CUST_38SC0YB28H,first_250,High,Everyday UPI with monthly organisation credit (salary-like),2931,711,97.66,1.89,temporal richness,100.0,0.883
+customer_0338,CUST_39KEV7D33M,first_250,High,"Everyday UPI spenders, no regular organisation credit",2395,669,93.89,0.0,amount realism,50.0,0.83
+customer_0345,CUST_3B00FKN6TK,first_250,High,Everyday UPI with monthly organisation credit (salary-like),3605,722,91.38,3.01,temporal richness,300.0,0.809
+customer_0347,CUST_3B2HM7VX4B,added_400,High,Everyday UPI with monthly organisation credit (salary-like),2520,705,90.93,0.0,temporal richness,100.0,0.779
+customer_0354,CUST_3CHVZG43NP,added_400,High,Everyday UPI with monthly organisation credit (salary-like),4752,726,91.78,0.0,temporal richness,100.0,0.867
+customer_0358,CUST_3DFXY20M3C,added_400,High,Everyday UPI with monthly organisation credit (salary-like),2841,711,90.71,9.66,temporal richness,148.0,0.787
+customer_0361,CUST_3EFH09G278,added_400,High,Everyday UPI with monthly organisation credit (salary-like),3828,725,91.01,0.0,temporal richness,100.0,0.829
+customer_0365,CUST_3FSVP9RMNQ,added_400,High,Everyday UPI with monthly organisation credit (salary-like),3860,716,92.08,0.0,temporal richness,100.0,0.857
+customer_0372,CUST_3JKASDWHV6,added_400,High,"Very active UPI, receives more than pays",2066,680,87.77,5.24,temporal richness,447.0,0.888
+customer_0389,CUST_3RT7N84VBZ,added_400,Medium,"Everyday UPI spenders, no regular organisation credit",2061,518,85.45,2.62,temporal richness,200.0,0.869
+customer_0393,CUST_3SFV4ZRV2P,added_400,High,Everyday UPI with monthly organisation credit (salary-like),3830,726,91.05,1.43,temporal richness,150.0,0.828
+customer_0398,CUST_3TGF1K1G5V,added_400,High,"Everyday UPI spenders, no regular organisation credit",1558,610,89.17,0.0,history sufficiency,57.0,0.888
+customer_0410,CUST_3X32EMGGXT,added_400,Medium,"Very active UPI, receives more than pays",1677,654,84.16,9.76,temporal richness,315.0,0.863
+customer_0411,CUST_3X6H82P1P7,first_250,High,"High-value, bank-transfer mix",2327,694,93.12,3.83,temporal richness,415.0,0.798
+customer_0416,CUST_3ZG3ZH9M60,added_400,Medium,"Very active UPI, receives more than pays",1787,661,84.42,6.05,temporal richness,382.0,0.864
+customer_0421,CUST_420ZVRA9GJ,first_250,High,"Everyday UPI spenders, no regular organisation credit",1839,649,95.02,0.0,temporal richness,100.0,0.803
+customer_0423,CUST_42F6J6X35X,first_250,Medium,"High-value, bank-transfer mix",1116,545,84.82,9.79,history sufficiency,300.0,0.771
+customer_0429,CUST_43PA1YQXAA,added_400,High,"Very active UPI, receives more than pays",2037,680,88.08,7.99,temporal richness,264.0,0.869
+customer_0430,CUST_445GRQNNDH,added_400,High,"Everyday UPI spenders, no regular organisation credit",2781,674,90.31,0.0,temporal richness,59.0,0.861
+customer_0431,CUST_44D30QAVW3,added_400,High,Everyday UPI with monthly organisation credit (salary-like),1697,652,89.45,0.0,temporal richness,250.0,0.754
+customer_0434,CUST_44XBZZW2ER,added_400,High,Everyday UPI with monthly organisation credit (salary-like),1860,659,91.0,8.02,temporal richness,123.5,0.83
+customer_0445,CUST_48TV2EZ7EM,added_400,High,Everyday UPI with monthly organisation credit (salary-like),1751,641,91.47,0.0,temporal richness,100.0,0.787
+customer_0448,CUST_49HKMMT6RB,first_250,Medium,"Cash and AePS users, little UPI",2129,686,83.58,25.95,temporal richness,500.0,0.017
+customer_0454,CUST_4C51G6W6VK,added_400,High,Everyday UPI with monthly organisation credit (salary-like),2035,682,92.52,0.0,temporal richness,100.0,0.823
+customer_0460,CUST_4DRJS42ZS6,added_400,Medium,"Very active UPI, receives more than pays",2415,704,84.71,8.95,temporal richness,409.5,0.885
+customer_0465,CUST_4HQF1XVQMW,added_400,High,Everyday UPI with monthly organisation credit (salary-like),4884,725,92.63,1.13,temporal richness,80.0,0.82
+customer_0471,CUST_4JSNB72V01,first_250,Medium,"Very active UPI, receives more than pays",1984,672,88.86,10.88,temporal richness,350.0,0.868
+customer_0473,CUST_4M6MJ31GNX,first_250,High,Everyday UPI with monthly organisation credit (salary-like),2261,689,93.62,0.0,temporal richness,100.0,0.824
+customer_0476,CUST_4N01SE8PS3,first_250,Low,"Mostly receives money, larger amounts (small trader-like)",2085,650,80.24,2.57,transaction diversity,270.0,0.822
+customer_0483,CUST_4QFP0Y5E4G,added_400,High,"Everyday UPI spenders, no regular organisation credit",2178,653,92.28,0.0,temporal richness,100.0,0.881
+customer_0484,CUST_4QJ30YY93M,first_250,High,"Very active UPI, receives more than pays",3955,604,92.2,4.09,temporal richness,328.0,0.852
+customer_0487,CUST_4RGT5YCGX2,first_250,High,Everyday UPI with monthly organisation credit (salary-like),3800,690,97.93,0.0,temporal richness,100.0,0.851
+customer_0491,CUST_4TA6S3DNXG,first_250,High,Everyday UPI with monthly organisation credit (salary-like),2349,690,94.0,0.0,temporal richness,140.0,0.752
+customer_0492,CUST_4TMCPTDHBD,added_400,High,"Everyday UPI spenders, no regular organisation credit",1600,601,91.22,0.0,history sufficiency,96.0,0.879
+customer_0509,CUST_4Z73GWXWXR,added_400,High,Everyday UPI with monthly organisation credit (salary-like),1999,679,91.71,2.74,temporal richness,100.0,0.734
+customer_0510,CUST_4ZKSMT0N0B,first_250,High,"Very active UPI, receives more than pays",2550,693,92.45,0.0,temporal richness,222.0,0.858
+customer_0519,CUST_51S2JE03AA,added_400,High,"Everyday UPI spenders, no regular organisation credit",2134,645,89.68,9.94,temporal richness,50.0,0.87
+customer_0523,CUST_53TB5XWBKQ,added_400,Medium,Everyday UPI with monthly organisation credit (salary-like),2723,706,94.42,12.18,temporal richness,150.0,0.809
+customer_0529,CUST_56DS7V1QJC,added_400,Medium,Everyday UPI with monthly organisation credit (salary-like),1983,674,90.4,0.0,temporal richness,97.0,0.86
+customer_0532,CUST_57KG9HG7ZF,added_400,High,"Everyday UPI spenders, no regular organisation credit",1771,616,89.15,0.0,temporal richness,50.0,0.833
+customer_0544,CUST_5AHCTXY0C0,added_400,High,Everyday UPI with monthly organisation credit (salary-like),1727,645,91.55,0.0,temporal richness,100.0,0.828
+customer_0545,CUST_5AWVSMNSDX,added_400,High,"Very active UPI, receives more than pays",4552,728,86.73,8.32,temporal richness,200.0,0.897
+customer_0548,CUST_5D9V5158N7,added_400,High,Everyday UPI with monthly organisation credit (salary-like),1938,665,91.85,0.0,temporal richness,150.0,0.839
+customer_0556,CUST_5HK4EFRQZW,added_400,High,"Everyday UPI spenders, no regular organisation credit",2270,672,88.81,0.83,temporal richness,67.0,0.857
+customer_0561,CUST_5JQ6758GVG,added_400,High,Everyday UPI with monthly organisation credit (salary-like),1780,650,88.84,0.0,temporal richness,150.0,0.794
+customer_0564,CUST_5K4QWARB4J,first_250,High,"Very active UPI, receives more than pays",3754,726,91.69,0.0,transaction diversity,150.0,0.881
+customer_0566,CUST_5K64YCPMBM,added_400,Medium,"Very active UPI, receives more than pays",2257,692,84.92,15.31,temporal richness,302.0,0.895
+customer_0588,CUST_5VXST1AC8R,added_400,Medium,"Everyday UPI spenders, no regular organisation credit",2443,673,86.72,5.81,temporal richness,60.0,0.895
+customer_0589,CUST_5WA22RG2FS,added_400,High,Everyday UPI with monthly organisation credit (salary-like),1758,663,89.4,8.46,temporal richness,200.0,0.767
+customer_0590,CUST_5WAE0PXW1M,added_400,High,Everyday UPI with monthly organisation credit (salary-like),2901,708,91.44,0.0,temporal richness,67.0,0.8
+customer_0597,CUST_5YQA2AD0HA,first_250,Medium,"High-value, bank-transfer mix",2021,672,86.71,24.45,temporal richness,500.0,0.744
+customer_0604,CUST_60TH79ZCTS,added_400,Medium,"High-value, bank-transfer mix",1082,558,82.99,1.13,history sufficiency,300.0,0.781
+customer_0605,CUST_61B4JTVA3J,first_250,High,Everyday UPI with monthly organisation credit (salary-like),2834,701,94.27,0.0,temporal richness,100.0,0.832
+customer_0609,CUST_62JAJ8KY6M,added_400,High,"Very active UPI, receives more than pays",3217,718,85.96,0.0,temporal richness,218.0,0.885
+customer_0616,CUST_65HQMPGAQ4,added_400,Medium,"Everyday UPI spenders, no regular organisation credit",1238,578,85.6,0.0,history sufficiency,100.0,0.782
+customer_0618,CUST_65R5KSDTZB,added_400,High,"Everyday UPI spenders, no regular organisation credit",1862,628,87.9,0.0,temporal richness,96.0,0.872
+customer_0626,CUST_68PAX7XKTW,first_250,High,Everyday UPI with monthly organisation credit (salary-like),3004,713,94.75,0.0,temporal richness,53.0,0.822
+customer_0638,CUST_6BJTCX0DZK,added_400,Medium,"Very active UPI, receives more than pays",3406,721,84.56,12.66,temporal richness,402.5,0.849
+customer_0639,CUST_6CCFQ5ZQET,first_250,High,"Everyday UPI spenders, no regular organisation credit",2281,667,95.09,0.0,temporal richness,163.575,0.747
+customer_0649,CUST_6EP2H85CW1,added_400,Medium,"Very active UPI, receives more than pays",2917,713,85.24,26.92,temporal richness,250.0,0.85
+customer_0650,CUST_6ETTXCQ7E2,first_250,Medium,"Very active UPI, receives more than pays",2015,681,92.36,16.2,temporal richness,200.0,0.82
+customer_0653,CUST_6F2S2B0NXJ,added_400,High,Everyday UPI with monthly organisation credit (salary-like),1560,624,88.9,0.0,temporal richness,399.0,0.831
+customer_0666,CUST_6N47XK98G1,added_400,High,"Everyday UPI spenders, no regular organisation credit",4350,703,90.21,0.0,temporal richness,72.0,0.851
+customer_0678,CUST_6SPQ8KN1M6,added_400,Medium,"Very active UPI, receives more than pays",2377,701,87.06,0.0,temporal richness,300.0,0.885
+customer_0680,CUST_6T5QT5SH8H,first_250,High,Everyday UPI with monthly organisation credit (salary-like),4926,723,92.89,1.13,temporal richness,100.0,0.754
+customer_0682,CUST_6VH0V9R9K7,added_400,Medium,"Very active UPI, receives more than pays",2587,709,84.52,10.39,temporal richness,369.5,0.891
+customer_0683,CUST_6VX14NXBE2,added_400,High,"Everyday UPI spenders, no regular organisation credit",2227,648,91.29,0.0,temporal richness,100.0,0.897
+customer_0684,CUST_6W82A68C9V,added_400,Medium,Everyday UPI with monthly organisation credit (salary-like),2823,712,90.58,0.0,temporal richness,90.33,0.783
+customer_0693,CUST_6YM6V8BVNV,added_400,High,"Everyday UPI spenders, no regular organisation credit",2045,657,88.03,0.0,temporal richness,100.0,0.848
+customer_0696,CUST_6ZCKW4HM2X,first_250,High,"Everyday UPI spenders, no regular organisation credit",2469,668,93.03,0.0,temporal richness,130.0,0.826
+customer_0698,CUST_705E648008,first_250,High,"Everyday UPI spenders, no regular organisation credit",3722,706,94.53,0.0,transaction diversity,60.0,0.848
+customer_0701,CUST_70F2WDP0BS,added_400,High,"Everyday UPI spenders, no regular organisation credit",2005,652,89.49,3.65,temporal richness,50.0,0.884
+customer_0706,CUST_73H27RXVR7,added_400,Medium,"Very active UPI, receives more than pays",1837,668,85.37,0.0,temporal richness,150.0,0.898
+customer_0708,CUST_741PJ6PE7F,added_400,High,Everyday UPI with monthly organisation credit (salary-like),2535,697,90.69,2.17,temporal richness,200.0,0.786
+customer_0713,CUST_7553WSEH1F,added_400,Medium,"Everyday UPI spenders, no regular organisation credit",2223,654,92.36,23.0,low artifacts,50.0,0.875
+customer_0714,CUST_75CAC94M09,added_400,Medium,"Very active UPI, receives more than pays",1473,634,87.05,6.18,temporal richness,271.5,0.844
+customer_0716,CUST_77CR4AY5P1,first_250,High,Everyday UPI with monthly organisation credit (salary-like),4593,729,95.4,1.22,temporal richness,100.0,0.761
+customer_0732,CUST_7D4F5E9H36,added_400,Medium,"Very active UPI, receives more than pays",4468,729,85.67,10.85,temporal richness,300.0,0.884
+customer_0736,CUST_7F8EEGJMSY,added_400,High,"Everyday UPI spenders, no regular organisation credit",1684,624,89.56,9.54,temporal richness,137.025,0.82
+customer_0740,CUST_7H0TEKA2WK,added_400,High,"Everyday UPI spenders, no regular organisation credit",1790,610,90.8,0.0,temporal richness,97.0,0.867
+customer_0741,CUST_7H42GPZVWV,first_250,High,Everyday UPI with monthly organisation credit (salary-like),3681,718,93.92,0.0,temporal richness,74.0,0.834
+customer_0742,CUST_7H49279SN2,first_250,Medium,Everyday UPI with monthly organisation credit (salary-like),2361,576,93.05,11.54,temporal richness,210.0,0.788
+customer_0743,CUST_7HANPN9WHB,added_400,High,"Very active UPI, receives more than pays",2871,711,85.08,3.76,temporal richness,309.0,0.884
+customer_0752,CUST_7KTVACKYT8,added_400,Medium,"Everyday UPI spenders, no regular organisation credit",1496,596,89.37,0.0,history sufficiency,152.82,0.849
+customer_0756,CUST_7P0PB0FKD7,added_400,Medium,"Very active UPI, receives more than pays",2723,715,84.72,15.87,temporal richness,200.0,0.84
+customer_0757,CUST_7P7FD01F4E,first_250,High,Everyday UPI with monthly organisation credit (salary-like),2270,695,96.48,0.0,temporal richness,95.0,0.851
+customer_0763,CUST_7RM90P82XH,added_400,High,"Everyday UPI spenders, no regular organisation credit",1921,650,89.51,0.0,temporal richness,100.0,0.851
+customer_0764,CUST_7RQBJDGG3A,added_400,High,Everyday UPI with monthly organisation credit (salary-like),1940,664,90.92,2.83,temporal richness,150.0,0.792
+customer_0765,CUST_7RS4N2PWA3,added_400,High,"Everyday UPI spenders, no regular organisation credit",2105,643,90.35,7.19,temporal richness,100.0,0.837
+customer_0768,CUST_7T0KSCAPDE,first_250,Medium,"High-value, bank-transfer mix",1913,679,86.88,25.68,temporal richness,497.0,0.813
+customer_0769,CUST_7T1V13RJSV,added_400,High,Everyday UPI with monthly organisation credit (salary-like),1897,662,92.43,5.76,temporal richness,150.0,0.776
+customer_0771,CUST_7T8EP343G4,added_400,Medium,Everyday UPI with monthly organisation credit (salary-like),1510,619,89.89,0.0,history sufficiency,146.0,0.781
+customer_0776,CUST_7W58EVX8NJ,first_250,Medium,"High-value, bank-transfer mix",1289,588,86.29,0.0,history sufficiency,236.5,0.815
+customer_0778,CUST_7WBPF738ZT,first_250,High,"Everyday UPI spenders, no regular organisation credit",3802,693,95.24,0.0,temporal richness,90.0,0.865
+customer_0781,CUST_7X7A91FF8D,first_250,Medium,"Very active UPI, receives more than pays",2226,688,90.98,2.43,temporal richness,100.0,0.889
+customer_0789,CUST_823ZF8W328,added_400,High,Everyday UPI with monthly organisation credit (salary-like),1656,639,89.55,0.0,temporal richness,150.0,0.838
+customer_0804,CUST_8604S9DDZP,added_400,High,"Everyday UPI spenders, no regular organisation credit",1973,645,89.76,0.0,temporal richness,100.0,0.866
+customer_0809,CUST_8840Z3AP6J,added_400,High,Everyday UPI with monthly organisation credit (salary-like),1630,640,90.16,0.0,temporal richness,283.0,0.855
+customer_0812,CUST_88EDCET1B6,first_250,High,"Everyday UPI spenders, no regular organisation credit",2280,650,93.52,0.0,temporal richness,100.0,0.897
+customer_0815,CUST_899ETZKPNH,added_400,Medium,"Very active UPI, receives more than pays",3376,720,84.84,29.11,temporal richness,300.0,0.825
+customer_0818,CUST_89YQY9K2G7,added_400,Medium,"Very active UPI, receives more than pays",2446,700,84.56,8.83,temporal richness,320.0,0.87
+customer_0835,CUST_8HPGD9HMRV,added_400,Medium,"Very active UPI, receives more than pays",2704,713,86.5,24.0,temporal richness,250.0,0.844
+customer_0837,CUST_8JHK8Z0CKK,added_400,High,Everyday UPI with monthly organisation credit (salary-like),2665,696,91.78,0.0,temporal richness,91.0,0.774
+customer_0841,CUST_8KGHSC8N4X,added_400,Medium,"Very active UPI, receives more than pays",1461,629,85.93,0.0,temporal richness,252.0,0.765
+customer_0842,CUST_8KTYJD2V42,first_250,High,"Everyday UPI spenders, no regular organisation credit",2598,675,93.07,0.0,temporal richness,100.0,0.84
+customer_0854,CUST_8QC3Y6KZ93,first_250,High,"Very active UPI, receives more than pays",2336,696,92.11,2.34,temporal richness,159.0,0.813
+customer_0856,CUST_8QX490WEZX,first_250,High,"Cash and AePS users, little UPI",2678,696,88.94,2.02,amount realism,250.0,0.466
+customer_0862,CUST_8RYFFA7X2V,first_250,High,"Everyday UPI spenders, no regular organisation credit",3135,672,94.05,0.0,temporal richness,100.0,0.894
+customer_0868,CUST_8SRFTN58A9,added_400,High,"Everyday UPI spenders, no regular organisation credit",3439,695,91.51,0.0,temporal richness,60.0,0.876
+customer_0869,CUST_8SY02D7X6F,added_400,Medium,"Cash and AePS users, little UPI",1376,614,80.83,2.31,transaction diversity,250.0,0.387
+customer_0871,CUST_8T31D9T8FM,first_250,High,"Very active UPI, receives more than pays",3421,723,92.22,1.57,temporal richness,249.0,0.895
+customer_0874,CUST_8TTG6N4XE4,added_400,Medium,"Everyday UPI spenders, no regular organisation credit",1507,617,86.84,0.0,temporal richness,149.0,0.747
+customer_0876,CUST_8VH4XWSN6D,added_400,High,"Very active UPI, receives more than pays",4653,726,86.83,4.63,temporal richness,300.0,0.857
+customer_0878,CUST_8W03MX19ZH,added_400,Medium,"Very active UPI, receives more than pays",4032,727,84.87,2.68,temporal richness,300.0,0.835
+customer_0882,CUST_8XY4KJA3A3,first_250,High,"Very active UPI, receives more than pays",2208,687,95.61,2.46,temporal richness,240.0,0.802
+customer_0883,CUST_8Y6HY2V4ZD,added_400,Low,Everyday UPI with monthly organisation credit (salary-like),3308,724,87.78,36.35,temporal richness,600.0,0.76
+customer_0886,CUST_8ZTXASG6P7,first_250,High,"Everyday UPI spenders, no regular organisation credit",2031,638,94.49,0.62,amount realism,50.0,0.855
+customer_0892,CUST_92H5EPRESM,added_400,High,Everyday UPI with monthly organisation credit (salary-like),2586,703,92.63,4.21,temporal richness,80.0,0.79
+customer_0895,CUST_92WJ7JQKN0,first_250,High,"High-value, bank-transfer mix",1941,673,92.76,0.0,temporal richness,222.0,0.794
+customer_0896,CUST_939ATS72NF,added_400,Medium,"Very active UPI, receives more than pays",2708,707,84.3,1.99,temporal richness,250.0,0.871
+customer_0897,CUST_939XRTZ39W,added_400,Medium,"Very active UPI, receives more than pays",2895,719,84.0,26.09,temporal richness,500.0,0.841
+customer_0902,CUST_94J0SSPR85,added_400,Medium,"Cash and AePS users, little UPI",1672,638,81.46,11.94,transaction diversity,200.0,0.465
+customer_0903,CUST_94WYWT9YX4,first_250,Medium,"Mostly receives money, larger amounts (small trader-like)",3420,573,84.71,22.01,temporal richness,130.0,0.817
+customer_0906,CUST_96R39TKQ85,added_400,High,"Everyday UPI spenders, no regular organisation credit",2168,646,88.8,0.0,temporal richness,100.0,0.866
+customer_0909,CUST_97HQRTTF8B,first_250,High,"Everyday UPI spenders, no regular organisation credit",2027,632,92.4,0.0,temporal richness,69.825,0.877
+customer_0910,CUST_97Y3Z89FSJ,first_250,High,Everyday UPI with monthly organisation credit (salary-like),4144,714,94.23,0.0,temporal richness,71.0,0.869
+customer_0913,CUST_98K4M13XPH,first_250,High,"Everyday UPI spenders, no regular organisation credit",2428,685,92.92,0.0,temporal richness,50.0,0.845
+customer_0914,CUST_994VNXK4V3,added_400,Medium,Everyday UPI with monthly organisation credit (salary-like),1460,613,88.8,0.0,history sufficiency,160.0,0.83
+customer_0926,CUST_9D8PH4W7WN,added_400,High,Everyday UPI with monthly organisation credit (salary-like),4702,721,90.67,0.0,temporal richness,53.0,0.836
+customer_0927,CUST_9E0A7BEJGC,added_400,High,"Everyday UPI spenders, no regular organisation credit",1631,605,90.5,0.0,temporal richness,79.55,0.874
+customer_0933,CUST_9F5WJB9W1S,first_250,High,"Everyday UPI spenders, no regular organisation credit",2493,679,94.63,3.84,temporal richness,100.0,0.735
+customer_0953,CUST_9PRRF6Z4W1,first_250,High,"Everyday UPI spenders, no regular organisation credit",2993,710,92.52,3.32,temporal richness,60.0,0.834
+customer_0967,CUST_9T7R18XYCC,first_250,Medium,"Mostly receives money, larger amounts (small trader-like)",3892,628,87.3,6.95,temporal richness,215.0,0.867
+customer_0972,CUST_9WGE764ADR,added_400,High,Everyday UPI with monthly organisation credit (salary-like),2022,682,93.47,0.0,temporal richness,140.0,0.796
+customer_0979,CUST_9XVFSMN25H,added_400,High,Everyday UPI with monthly organisation credit (salary-like),1662,643,90.75,0.0,history sufficiency,200.0,0.769
+customer_0980,CUST_9Y2MNJFW9Y,first_250,High,"Everyday UPI spenders, no regular organisation credit",4961,709,95.73,0.0,temporal richness,72.0,0.882
+customer_0981,CUST_9Y3JR9058T,first_250,Medium,"Cash and AePS users, little UPI",1735,653,84.2,9.22,transaction diversity,720.0,0.449
+customer_0992,CUST_A0Q3CPAPD9,added_400,High,"Very active UPI, receives more than pays",3396,719,86.89,9.55,temporal richness,451.0,0.897
+customer_0996,CUST_A2ACRC497Z,first_250,Low,"Mostly receives money, larger amounts (small trader-like)",3148,711,83.78,5.1,transaction diversity,150.0,0.841
+customer_1002,CUST_A4MCNAT4SG,added_400,Medium,"Mostly receives money, larger amounts (small trader-like)",1585,630,81.63,0.0,transaction diversity,300.0,0.86
+customer_1003,CUST_A5DTPVXFRG,added_400,Low,"Very active UPI, receives more than pays",2031,683,86.85,5.31,temporal richness,280.0,0.875
+customer_1004,CUST_A62NS0S943,added_400,Medium,"High-value, bank-transfer mix",1502,617,83.22,3.63,temporal richness,459.0,0.779
+customer_1005,CUST_A6BC00D850,added_400,Medium,"Very active UPI, receives more than pays",3279,719,87.18,21.37,temporal richness,315.0,0.859
+customer_1013,CUST_A8QASWBM63,first_250,High,"Very active UPI, receives more than pays",2447,700,94.91,4.5,temporal richness,130.5,0.832
+customer_1020,CUST_ABBAZMRN8J,added_400,High,Everyday UPI with monthly organisation credit (salary-like),4783,727,89.67,2.28,temporal richness,100.0,0.818
+customer_1021,CUST_ABCGGQ3TTW,added_400,High,"Everyday UPI spenders, no regular organisation credit",2619,700,91.85,6.26,temporal richness,150.0,0.824
+customer_1022,CUST_ABKD9CK6YX,first_250,Medium,"High-value, bank-transfer mix",1211,579,85.46,9.19,history sufficiency,850.0,0.787
+customer_1033,CUST_AF73EE6FCG,added_400,Medium,"Very active UPI, receives more than pays",3873,724,84.89,4.19,temporal richness,300.0,0.854
+customer_1039,CUST_AGNQ5RS97Z,first_250,High,Everyday UPI with monthly organisation credit (salary-like),1836,667,94.07,0.0,temporal richness,200.0,0.811
+customer_1042,CUST_AJMHA4DDN8,first_250,Medium,"Very active UPI, receives more than pays",2542,706,91.46,17.13,temporal richness,500.0,0.807
+customer_1043,CUST_AJW9TGTZ3T,added_400,High,Everyday UPI with monthly organisation credit (salary-like),1685,638,90.0,9.78,temporal richness,220.0,0.788
+customer_1044,CUST_AK8RPEY19P,added_400,High,Everyday UPI with monthly organisation credit (salary-like),1989,672,89.93,2.72,temporal richness,114.5,0.738
+customer_1045,CUST_AK9JW4G7ZP,first_250,High,"Very active UPI, receives more than pays",2516,700,93.57,0.0,temporal richness,179.5,0.823
+customer_1054,CUST_AQB137J36H,added_400,Medium,"Very active UPI, receives more than pays",3132,712,87.64,13.77,temporal richness,349.0,0.867
+customer_1063,CUST_ATFP4J8JFH,added_400,High,"Everyday UPI spenders, no regular organisation credit",2781,667,90.98,0.0,temporal richness,70.0,0.84
+customer_1071,CUST_AWQ58R86AR,added_400,High,"Everyday UPI spenders, no regular organisation credit",3113,685,88.63,0.0,temporal richness,100.0,0.864
+customer_1073,CUST_AX5F7C79V6,added_400,Medium,"Very active UPI, receives more than pays",1850,661,83.91,5.9,temporal richness,341.5,0.843
+customer_1074,CUST_AXRE3Z4NXW,first_250,High,"Everyday UPI spenders, no regular organisation credit",1752,634,92.18,0.0,temporal richness,100.0,0.854
+customer_1082,CUST_B2E4327VWN,first_250,High,"Everyday UPI spenders, no regular organisation credit",2875,672,92.91,0.0,temporal richness,100.0,0.857
+customer_1084,CUST_B3BCDQBGZK,first_250,High,"Very active UPI, receives more than pays",2408,696,90.05,0.0,temporal richness,140.0,0.87
+customer_1087,CUST_B455KW4J3K,first_250,High,"Very active UPI, receives more than pays",4246,726,92.43,7.73,temporal richness,500.0,0.845
+customer_1089,CUST_B52ARQ0ANC,added_400,High,"Very active UPI, receives more than pays",1847,662,86.33,0.0,temporal richness,140.0,0.882
+customer_1091,CUST_B6JZ37ATQC,first_250,High,"Cash and AePS users, little UPI",1891,668,87.55,8.52,transaction diversity,300.0,0.469
+customer_1094,CUST_B7F8M4K0XK,added_400,Medium,"Everyday UPI spenders, no regular organisation credit",1335,566,89.22,0.0,history sufficiency,80.0,0.814
+customer_1095,CUST_B7GZB3FX3Y,first_250,High,"Everyday UPI spenders, no regular organisation credit",2099,684,91.74,0.0,temporal richness,100.0,0.834
+customer_1098,CUST_B84HQZ5M71,first_250,Medium,"Very active UPI, receives more than pays",3336,721,90.01,18.03,temporal richness,325.0,0.791
+customer_1100,CUST_B98DK727Z8,added_400,High,"Everyday UPI spenders, no regular organisation credit",1975,634,88.86,2.3,temporal richness,100.0,0.849
+customer_1102,CUST_BA9991GN1H,added_400,Medium,"Very active UPI, receives more than pays",1401,600,84.36,0.0,temporal richness,410.0,0.878
+customer_1109,CUST_BBY7G4JJJ5,first_250,High,"Everyday UPI spenders, no regular organisation credit",2101,659,93.2,2.63,temporal richness,90.0,0.826
+customer_1110,CUST_BCBRZFY9AB,added_400,High,Everyday UPI with monthly organisation credit (salary-like),2205,702,91.61,8.82,temporal richness,122.0,0.83
+customer_1111,CUST_BD9ZCFK77P,added_400,High,"Everyday UPI spenders, no regular organisation credit",1887,664,89.84,3.84,temporal richness,80.0,0.824
+customer_1113,CUST_BDD2HJHB1C,added_400,Medium,"Very active UPI, receives more than pays",2858,712,87.91,23.0,temporal richness,181.0,0.823
+customer_1122,CUST_BGW16WCTKG,added_400,Medium,"Very active UPI, receives more than pays",2039,676,87.36,0.0,temporal richness,206.0,0.888
+customer_1124,CUST_BHF91PX833,added_400,High,"Everyday UPI spenders, no regular organisation credit",2868,667,91.53,0.0,temporal richness,60.0,0.871
+customer_1128,CUST_BJSV5X2YVR,added_400,Medium,"Very active UPI, receives more than pays",2967,714,85.61,12.82,temporal richness,200.0,0.865
+customer_1141,CUST_BPW2KWCM3J,added_400,Medium,"Very active UPI, receives more than pays",1708,653,85.38,0.0,temporal richness,325.0,0.874
+customer_1142,CUST_BQ297QS1N7,first_250,High,"Cash and AePS users, little UPI",3768,725,85.55,7.82,amount realism,500.0,0.0
+customer_1143,CUST_BQ2AZQR1GG,first_250,Medium,"High-value, bank-transfer mix",1084,554,83.67,5.01,history sufficiency,300.0,0.814
+customer_1144,CUST_BQDX4HC0TE,added_400,High,Everyday UPI with monthly organisation credit (salary-like),1655,632,90.91,0.0,temporal richness,150.0,0.703
+customer_1145,CUST_BQGYN9FCHM,first_250,High,"Very active UPI, receives more than pays",2813,705,94.39,9.7,temporal richness,250.0,0.756
+customer_1148,CUST_BR986FTEJF,added_400,High,Everyday UPI with monthly organisation credit (salary-like),2242,689,91.38,0.0,temporal richness,100.0,0.791
+customer_1150,CUST_BRW3TYF8VR,added_400,High,Everyday UPI with monthly organisation credit (salary-like),1816,646,92.46,0.0,temporal richness,150.0,0.803
+customer_1160,CUST_BWCT6T0934,added_400,Medium,"Very active UPI, receives more than pays",2425,687,86.54,2.23,temporal richness,246.5,0.853
+customer_1161,CUST_BXA9MDJ9ZC,added_400,High,Everyday UPI with monthly organisation credit (salary-like),1784,662,92.45,0.0,temporal richness,353.0,0.82
+customer_1165,CUST_BYCXSCDVFB,first_250,High,"Everyday UPI spenders, no regular organisation credit",2902,692,96.07,0.0,temporal richness,100.0,0.883
+customer_1168,CUST_BZ502VW95G,added_400,Medium,"Very active UPI, receives more than pays",1550,634,84.05,0.0,temporal richness,300.0,0.866
+customer_1175,CUST_C1T8SKQC9G,added_400,High,"Very active UPI, receives more than pays",1602,636,86.87,0.0,temporal richness,252.0,0.888
+customer_1188,CUST_C44BQXGD9H,added_400,High,Everyday UPI with monthly organisation credit (salary-like),4864,730,92.58,1.12,temporal richness,100.0,0.864
+customer_1191,CUST_C5TG0JBCX6,first_250,Low,"High-value, bank-transfer mix",1029,543,84.39,0.0,history sufficiency,499.0,0.825
+customer_1209,CUST_CBE61E91KB,first_250,High,"Everyday UPI spenders, no regular organisation credit",2540,683,93.31,0.0,temporal richness,60.0,0.87
+customer_1221,CUST_CDQT2R78V1,first_250,Medium,"High-value, bank-transfer mix",1584,635,82.7,3.42,temporal richness,423.5,0.825
+customer_1223,CUST_CDX4FTTCHB,added_400,High,Everyday UPI with monthly organisation credit (salary-like),2418,700,90.98,0.0,temporal richness,100.0,0.809
+customer_1225,CUST_CGBXYAH5TH,first_250,High,"Everyday UPI spenders, no regular organisation credit",3166,684,94.99,0.0,amount realism,50.0,0.868
+customer_1226,CUST_CGDH5SJ09C,added_400,High,"Everyday UPI spenders, no regular organisation credit",2040,642,91.38,0.0,temporal richness,50.0,0.827
+customer_1231,CUST_CGSSW11HHV,added_400,Medium,"Very active UPI, receives more than pays",3060,699,88.09,3.49,transaction diversity,200.0,0.86
+customer_1235,CUST_CHJYAG3PRV,added_400,Medium,"Everyday UPI spenders, no regular organisation credit",1352,597,91.09,0.0,history sufficiency,172.57,0.784
+customer_1237,CUST_CJBTD35BY6,added_400,Medium,Everyday UPI with monthly organisation credit (salary-like),2638,700,89.98,0.0,temporal richness,92.5,0.814
+customer_1239,CUST_CJE8DQGZ18,first_250,Medium,"Cash and AePS users, little UPI",2535,706,85.01,13.2,transaction diversity,1000.0,0.012
+customer_1248,CUST_CNEZ34KBZN,added_400,Medium,Everyday UPI with monthly organisation credit (salary-like),1523,624,89.41,0.0,history sufficiency,500.0,0.766
+customer_1250,CUST_CNPPXAN20S,added_400,Medium,"Everyday UPI spenders, no regular organisation credit",1305,592,88.59,0.76,history sufficiency,100.0,0.888
+customer_1253,CUST_CPE1AX46YR,added_400,Medium,"Very active UPI, receives more than pays",4625,725,88.86,16.56,temporal richness,150.0,0.814
+customer_1254,CUST_CQ1EHMHAKB,added_400,Medium,"Very active UPI, receives more than pays",3389,724,84.86,0.0,temporal richness,246.0,0.885
+customer_1255,CUST_CQGZGDJW3G,added_400,Medium,"High-value, bank-transfer mix",1269,606,83.18,8.61,history sufficiency,800.0,0.822
+customer_1263,CUST_CV52D3VBYM,first_250,High,"Everyday UPI spenders, no regular organisation credit",2718,660,93.43,0.0,temporal richness,50.0,0.861
+customer_1271,CUST_CYHF3NCT49,added_400,High,Everyday UPI with monthly organisation credit (salary-like),2494,700,91.97,6.58,temporal richness,173.0,0.799
+customer_1275,CUST_D07DTFV4HY,added_400,High,Everyday UPI with monthly organisation credit (salary-like),1866,662,91.75,0.0,temporal richness,150.0,0.794
+customer_1277,CUST_D0ED6NJQCY,added_400,Medium,"Cash and AePS users, little UPI",1167,580,80.58,12.28,history sufficiency,500.0,0.211
+customer_1279,CUST_D1760ET27T,added_400,High,Everyday UPI with monthly organisation credit (salary-like),2043,682,89.45,2.68,temporal richness,150.0,0.799
+customer_1282,CUST_D1HDBCFHZN,added_400,Medium,"Cash and AePS users, little UPI",3189,720,80.32,13.33,temporal richness,200.0,0.367
+customer_1289,CUST_D2CPV5TGDP,first_250,High,Everyday UPI with monthly organisation credit (salary-like),2496,687,93.77,0.0,temporal richness,50.0,0.807
+customer_1293,CUST_D30VD8YHVE,added_400,High,Everyday UPI with monthly organisation credit (salary-like),2036,688,90.62,0.0,temporal richness,150.0,0.737
+customer_1303,CUST_D7KEPSCSXF,added_400,Medium,"Very active UPI, receives more than pays",1514,621,85.27,3.61,temporal richness,436.2,0.806
+customer_1310,CUST_DAMKZZ67CM,added_400,High,"Everyday UPI spenders, no regular organisation credit",1659,618,89.52,0.0,temporal richness,60.0,0.874
+customer_1314,CUST_DC6D1BGMFH,first_250,High,"Everyday UPI spenders, no regular organisation credit",2932,688,97.91,0.0,transaction diversity,70.0,0.857
+customer_1316,CUST_DCYPHHAWCJ,added_400,High,Everyday UPI with monthly organisation credit (salary-like),2699,710,92.13,0.0,temporal richness,100.0,0.809
+customer_1322,CUST_DDVB6749DY,first_250,High,Everyday UPI with monthly organisation credit (salary-like),3697,698,96.37,0.0,temporal richness,150.0,0.788
+customer_1335,CUST_DM61RDG10N,added_400,Medium,"Everyday UPI spenders, no regular organisation credit",1218,584,88.36,0.0,history sufficiency,209.5,0.731
+customer_1343,CUST_DQ7E0ZRQCJ,added_400,High,"Everyday UPI spenders, no regular organisation credit",1921,633,91.47,0.0,temporal richness,100.0,0.856
+customer_1346,CUST_DQCMXCC8FW,added_400,High,Everyday UPI with monthly organisation credit (salary-like),1545,630,91.28,3.53,history sufficiency,386.0,0.854
+customer_1348,CUST_DQY9R5TDM0,first_250,High,"Very active UPI, receives more than pays",1978,681,92.61,2.75,temporal richness,350.0,0.779
+customer_1352,CUST_DRK66DPNBQ,added_400,High,Everyday UPI with monthly organisation credit (salary-like),2502,698,90.57,0.0,temporal richness,80.0,0.805
+customer_1355,CUST_DSNNH22TDG,added_400,High,"Very active UPI, receives more than pays",1640,646,85.11,6.63,temporal richness,200.0,0.787
+customer_1359,CUST_DTNMVM0MEQ,added_400,Medium,Everyday UPI with monthly organisation credit (salary-like),1498,617,90.43,0.0,history sufficiency,159.0,0.81
+customer_1362,CUST_DV3TV9PQCF,added_400,Medium,"Mostly receives money, larger amounts (small trader-like)",1091,545,80.61,14.98,history sufficiency,450.0,0.826
+customer_1366,CUST_DVK9NYQQVM,added_400,Medium,"Very active UPI, receives more than pays",2434,558,85.01,26.62,temporal richness,150.0,0.855
+customer_1367,CUST_DW6YH7WJFF,first_250,High,"Everyday UPI spenders, no regular organisation credit",3340,704,91.84,0.0,temporal richness,100.0,0.81
+customer_1369,CUST_DX08WEQ64Q,first_250,High,Everyday UPI with monthly organisation credit (salary-like),1936,664,93.27,0.0,temporal richness,130.0,0.824
+customer_1371,CUST_DXT8J86BTS,added_400,High,"Everyday UPI spenders, no regular organisation credit",3133,699,89.9,8.72,temporal richness,100.0,0.81
+customer_1377,CUST_DZ2GB0B6Y1,added_400,High,Everyday UPI with monthly organisation credit (salary-like),1758,635,91.33,0.0,temporal richness,90.0,0.792
+customer_1379,CUST_DZ3SE0W74F,added_400,Medium,"Everyday UPI spenders, no regular organisation credit",1338,596,89.04,0.0,history sufficiency,70.0,0.865
+customer_1382,CUST_E0MF25H5D3,first_250,High,"Everyday UPI spenders, no regular organisation credit",4467,717,93.8,0.0,transaction diversity,50.0,0.857
+customer_1384,CUST_E1J9T0HS53,first_250,High,Everyday UPI with monthly organisation credit (salary-like),3326,722,95.01,4.93,temporal richness,125.0,0.798
+customer_1389,CUST_E335MP82VT,added_400,High,"Everyday UPI spenders, no regular organisation credit",3504,677,90.44,0.0,temporal richness,58.0,0.861
+customer_1391,CUST_E410XWDKNK,first_250,High,Everyday UPI with monthly organisation credit (salary-like),2433,690,97.78,0.0,temporal richness,100.0,0.843
+customer_1397,CUST_E5XMVK0YX8,first_250,High,Everyday UPI with monthly organisation credit (salary-like),1951,670,93.61,0.0,temporal richness,100.0,0.816
+customer_1401,CUST_E6PJKFV1N2,added_400,High,Everyday UPI with monthly organisation credit (salary-like),1917,684,92.8,0.0,temporal richness,122.0,0.834
+customer_1409,CUST_E8GZJ4KB60,added_400,Medium,Everyday UPI with monthly organisation credit (salary-like),1458,618,89.54,6.14,history sufficiency,300.0,0.713
+customer_1419,CUST_EC59Z54STF,first_250,High,"Everyday UPI spenders, no regular organisation credit",1911,660,93.11,0.0,temporal richness,116.5,0.869
+customer_1423,CUST_EENRHWNWAM,first_250,Medium,"High-value, bank-transfer mix",1217,586,83.67,0.0,history sufficiency,336.0,0.778
+customer_1427,CUST_EGWFCET8E3,first_250,Medium,"High-value, bank-transfer mix",1273,584,88.33,4.29,history sufficiency,250.0,0.776
+customer_1436,CUST_EK99PNRM9K,added_400,High,Everyday UPI with monthly organisation credit (salary-like),2252,684,89.8,0.0,temporal richness,110.0,0.771
+customer_1439,CUST_EMA2D9FN05,first_250,High,"Everyday UPI spenders, no regular organisation credit",2735,676,93.67,0.0,temporal richness,100.0,0.899
+customer_1441,CUST_EN9TQFYPFM,added_400,Medium,"High-value, bank-transfer mix",1465,626,84.2,1.77,temporal richness,500.0,0.792
+customer_1443,CUST_ENFW7GCWSD,first_250,Medium,"High-value, bank-transfer mix",1734,640,86.13,11.0,temporal richness,300.0,0.775
+customer_1446,CUST_EQM8687QHS,first_250,Medium,"Cash and AePS users, little UPI",1686,626,84.78,12.83,transaction diversity,350.0,0.444
+customer_1458,CUST_ETT33RSWKN,added_400,Medium,"Very active UPI, receives more than pays",3493,725,86.92,15.22,transaction diversity,100.0,0.86
+customer_1465,CUST_EWC0QAAZC4,added_400,Medium,"Everyday UPI spenders, no regular organisation credit",1391,592,91.4,0.0,history sufficiency,130.0,0.833
+customer_1470,CUST_EXC4BSMS01,added_400,High,Everyday UPI with monthly organisation credit (salary-like),1649,645,91.61,6.6,temporal richness,158.0,0.869
+customer_1473,CUST_EXW0WYMYYM,added_400,High,Everyday UPI with monthly organisation credit (salary-like),2767,717,91.03,0.0,temporal richness,100.0,0.815
+customer_1475,CUST_EZ6GAMX6TS,added_400,Medium,"High-value, bank-transfer mix",1124,566,82.49,9.77,history sufficiency,450.0,0.793
+customer_1488,CUST_F4WSZ0QJY3,first_250,High,Everyday UPI with monthly organisation credit (salary-like),3872,728,92.9,1.4,temporal richness,100.0,0.845
+customer_1490,CUST_F4YT44DB99,added_400,High,Everyday UPI with monthly organisation credit (salary-like),2190,693,91.49,2.53,temporal richness,130.0,0.748
+customer_1491,CUST_F52JZZS54F,first_250,High,Everyday UPI with monthly organisation credit (salary-like),2019,656,94.75,0.0,temporal richness,249.0,0.851
+customer_1492,CUST_F5JS653W8D,added_400,High,Everyday UPI with monthly organisation credit (salary-like),3557,725,92.88,0.0,temporal richness,100.0,0.868
+customer_1496,CUST_F6KJYDP6YH,added_400,High,"Everyday UPI spenders, no regular organisation credit",2591,661,90.05,1.12,temporal richness,100.0,0.869
+customer_1499,CUST_F7AJ8F604Z,added_400,High,"Everyday UPI spenders, no regular organisation credit",1966,646,92.46,9.6,history sufficiency,70.0,0.848
+customer_1508,CUST_FACXKSPTMK,added_400,Medium,"Everyday UPI spenders, no regular organisation credit",1653,643,89.77,13.23,history sufficiency,500.0,0.831
+customer_1514,CUST_FBC5S0Z15E,added_400,High,Everyday UPI with monthly organisation credit (salary-like),1752,629,91.48,0.0,temporal richness,100.0,0.819
+customer_1517,CUST_FCFXZNNXYP,added_400,High,"Everyday UPI spenders, no regular organisation credit",2039,627,91.02,0.0,temporal richness,67.0,0.889
+customer_1518,CUST_FCVAW31XRG,added_400,High,"Everyday UPI spenders, no regular organisation credit",2553,660,90.83,0.0,temporal richness,102.0,0.847
+customer_1521,CUST_FEV9HMFJB2,first_250,Medium,"High-value, bank-transfer mix",1288,592,87.07,0.0,history sufficiency,300.0,0.807
+customer_1529,CUST_FFVJTDRKJX,first_250,High,Everyday UPI with monthly organisation credit (salary-like),3743,722,93.5,4.37,temporal richness,180.0,0.79
+customer_1538,CUST_FKZDDJH70V,first_250,High,Everyday UPI with monthly organisation credit (salary-like),4984,729,92.92,0.0,temporal richness,100.0,0.81
+customer_1539,CUST_FM84VF08JD,added_400,Medium,"Mostly receives money, larger amounts (small trader-like)",1065,558,80.36,0.0,history sufficiency,197.67,0.813
+customer_1549,CUST_FRNYR7PWMA,added_400,Medium,"High-value, bank-transfer mix",1055,531,81.75,5.19,history sufficiency,500.0,0.687
+customer_1550,CUST_FRYC4TSXN8,first_250,High,"Very active UPI, receives more than pays",3359,718,91.7,1.6,temporal richness,159.0,0.854
+customer_1551,CUST_FS3RTKZ991,added_400,High,Everyday UPI with monthly organisation credit (salary-like),1907,676,91.1,0.0,temporal richness,150.0,0.805
+customer_1552,CUST_FS6E5ACBM8,first_250,High,"Very active UPI, receives more than pays",3152,712,94.68,1.75,temporal richness,245.0,0.834
+customer_1558,CUST_FVS2CJR482,added_400,High,"Everyday UPI spenders, no regular organisation credit",2329,650,91.7,4.68,temporal richness,100.0,0.831
+customer_1562,CUST_FXY281TDHV,first_250,High,"Everyday UPI spenders, no regular organisation credit",3197,660,94.0,0.0,temporal richness,50.0,0.821
+customer_1571,CUST_FZWHYSF8QT,added_400,High,Everyday UPI with monthly organisation credit (salary-like),2954,713,91.99,0.0,temporal richness,100.0,0.815
+customer_1577,CUST_G0QMBPE90R,added_400,Medium,"Everyday UPI spenders, no regular organisation credit",1135,563,86.01,0.0,history sufficiency,200.0,0.872
+customer_1579,CUST_G15JGMFAY9,added_400,High,"Everyday UPI spenders, no regular organisation credit",1580,608,88.59,0.0,temporal richness,82.0,0.809
+customer_1591,CUST_G3NZ8XSPE8,added_400,High,Everyday UPI with monthly organisation credit (salary-like),1880,652,91.09,0.0,temporal richness,149.0,0.793
+customer_1593,CUST_G42ESS8P6Y,added_400,High,Everyday UPI with monthly organisation credit (salary-like),4827,730,91.03,3.38,temporal richness,214.0,0.798
+customer_1594,CUST_G4T0WRZRNC,added_400,High,"Everyday UPI spenders, no regular organisation credit",2353,677,91.55,0.0,temporal richness,90.0,0.847
+customer_1598,CUST_G634D4JQ09,added_400,High,"Everyday UPI spenders, no regular organisation credit",2158,686,89.98,0.0,temporal richness,40.0,0.89
+customer_1609,CUST_G8V1N6H9FW,added_400,High,Everyday UPI with monthly organisation credit (salary-like),2116,672,91.46,0.0,temporal richness,100.0,0.831
+customer_1613,CUST_G99FG91RJP,first_250,Medium,"Mostly receives money, larger amounts (small trader-like)",1474,526,82.26,3.67,history sufficiency,370.0,0.809
+customer_1614,CUST_G9C2Y7YQWR,first_250,High,"Everyday UPI spenders, no regular organisation credit",2435,681,94.27,4.55,temporal richness,110.0,0.808
+customer_1619,CUST_GBP3W3GY5C,first_250,High,Everyday UPI with monthly organisation credit (salary-like),2041,590,92.42,0.0,temporal richness,100.0,0.73
+customer_1621,CUST_GC92ZW31AX,added_400,High,Everyday UPI with monthly organisation credit (salary-like),2901,715,91.99,0.0,temporal richness,100.0,0.745
+customer_1623,CUST_GCFJKFHJB0,first_250,Medium,"Very active UPI, receives more than pays",2593,707,89.88,14.57,temporal richness,312.5,0.884
+customer_1625,CUST_GDHR0J5SK2,added_400,High,"Everyday UPI spenders, no regular organisation credit",1557,613,88.8,0.0,history sufficiency,100.0,0.882
+customer_1627,CUST_GF506MDJN2,added_400,High,Everyday UPI with monthly organisation credit (salary-like),1869,659,92.54,0.0,behavioural consistency,130.0,0.78
+customer_1635,CUST_GGQV76GW3Z,added_400,High,"Everyday UPI spenders, no regular organisation credit",1893,660,90.47,0.0,temporal richness,100.0,0.822
+customer_1639,CUST_GH525BJTJD,first_250,High,Everyday UPI with monthly organisation credit (salary-like),2044,676,93.51,5.36,temporal richness,113.0,0.811
+customer_1643,CUST_GJ6AQZ6A6F,added_400,High,"Everyday UPI spenders, no regular organisation credit",1851,646,88.31,0.0,temporal richness,100.0,0.78
+customer_1646,CUST_GJSBAD4GS3,added_400,High,Everyday UPI with monthly organisation credit (salary-like),4121,722,92.19,0.0,temporal richness,100.0,0.821
+customer_1647,CUST_GK0574T1WN,added_400,High,"Everyday UPI spenders, no regular organisation credit",1831,661,88.84,0.0,temporal richness,100.0,0.767
+customer_1649,CUST_GKYKYWCJXX,first_250,Medium,"Mostly receives money, larger amounts (small trader-like)",1489,588,85.55,10.97,history sufficiency,290.0,0.781
+customer_1659,CUST_GQ8SC3G44E,added_400,Medium,"Very active UPI, receives more than pays",4206,721,87.92,10.21,temporal richness,300.0,0.826
+customer_1677,CUST_GV6AS9Z9SF,first_250,High,Everyday UPI with monthly organisation credit (salary-like),1774,650,94.03,0.0,temporal richness,100.0,0.852
+customer_1680,CUST_GVE59WZ8FM,first_250,High,Everyday UPI with monthly organisation credit (salary-like),2703,709,93.06,0.0,temporal richness,150.0,0.85
+customer_1682,CUST_GVFT8462KD,first_250,Medium,"High-value, bank-transfer mix",1848,672,85.69,11.75,temporal richness,500.0,0.8
+customer_1683,CUST_GVGJTYWQGQ,first_250,Medium,"High-value, bank-transfer mix",1340,595,83.96,8.15,temporal richness,580.0,0.824
+customer_1686,CUST_GWCMB7ATS6,first_250,Low,"Cash and AePS users, little UPI",2052,658,84.14,36.16,low artifacts,1000.0,0.024
+customer_1690,CUST_GWY59FA6N2,added_400,High,Everyday UPI with monthly organisation credit (salary-like),1760,661,88.66,0.0,temporal richness,100.0,0.841
+customer_1691,CUST_GX8Z8TCKKN,added_400,Medium,"Mostly receives money, larger amounts (small trader-like)",1406,594,80.81,15.47,temporal richness,250.0,0.83
+customer_1694,CUST_GYMVNHWFKX,added_400,High,"Everyday UPI spenders, no regular organisation credit",4084,688,90.92,3.53,temporal richness,93.0,0.827
+customer_1701,CUST_H16C9CRMHS,added_400,High,Everyday UPI with monthly organisation credit (salary-like),3319,717,90.23,0.0,temporal richness,130.0,0.804
+customer_1702,CUST_H1E9BT3H5S,added_400,Medium,"Mostly receives money, larger amounts (small trader-like)",1690,649,80.48,9.56,temporal richness,230.0,0.836
+customer_1704,CUST_H26Y3G6VEX,first_250,High,"Everyday UPI spenders, no regular organisation credit",3253,690,94.8,2.63,amount realism,50.0,0.845
+customer_1707,CUST_H417HACCN2,added_400,High,"Everyday UPI spenders, no regular organisation credit",4204,700,92.08,0.0,temporal richness,88.28999999999999,0.88
+customer_1712,CUST_H5C5X4H69P,first_250,High,"Very active UPI, receives more than pays",4293,728,91.25,3.76,temporal richness,248.0,0.852
+customer_1715,CUST_H5YRHPHAZW,added_400,High,Everyday UPI with monthly organisation credit (salary-like),3698,723,90.22,2.94,temporal richness,80.0,0.847
+customer_1726,CUST_H8QHSNPX4V,first_250,Medium,"Cash and AePS users, little UPI",3545,715,86.91,19.1,amount realism,500.0,0.034
+customer_1728,CUST_H8Z1RY7YDW,added_400,High,Everyday UPI with monthly organisation credit (salary-like),2416,703,92.42,4.55,temporal richness,150.0,0.82
+customer_1736,CUST_HCBJB823DM,first_250,Medium,"Very active UPI, receives more than pays",4337,717,88.41,22.38,transaction diversity,250.0,0.845
+customer_1737,CUST_HCNPW3FP9P,added_400,High,Everyday UPI with monthly organisation credit (salary-like),1860,677,88.68,5.85,temporal richness,350.0,0.793
+customer_1741,CUST_HE9N40ZF1N,first_250,High,Everyday UPI with monthly organisation credit (salary-like),2185,685,94.44,0.0,temporal richness,150.0,0.773
+customer_1747,CUST_HG6TAD323T,added_400,High,"Everyday UPI spenders, no regular organisation credit",2132,653,88.61,0.0,temporal richness,200.0,0.812
+customer_1750,CUST_HHH32VK9X3,added_400,Medium,"Everyday UPI spenders, no regular organisation credit",1292,590,90.19,0.0,history sufficiency,200.0,0.851
+customer_1751,CUST_HHSEX7E0ET,added_400,High,Everyday UPI with monthly organisation credit (salary-like),2231,681,91.85,0.95,temporal richness,60.0,0.828
+customer_1753,CUST_HJ9JFMBFC4,added_400,High,Everyday UPI with monthly organisation credit (salary-like),3769,724,91.03,7.24,temporal richness,200.0,0.77
+customer_1754,CUST_HJCX6A99EK,first_250,Medium,"High-value, bank-transfer mix",1468,605,88.28,0.0,history sufficiency,400.0,0.743
+customer_1760,CUST_HKKJKN8BQJ,first_250,Medium,"Mostly receives money, larger amounts (small trader-like)",1459,621,81.8,6.52,temporal richness,288.0,0.889
+customer_1762,CUST_HMDKE71RZK,added_400,High,"Everyday UPI spenders, no regular organisation credit",1641,655,89.04,0.0,temporal richness,150.0,0.844
+customer_1769,CUST_HN8Y100F4N,added_400,Low,"Very active UPI, receives more than pays",4616,725,86.63,37.77,low artifacts,290.0,0.854
+customer_1773,CUST_HPFCGSDXDM,added_400,High,"Very active UPI, receives more than pays",4716,726,86.91,3.43,temporal richness,150.0,0.892
+customer_1774,CUST_HQ1V0RP3XD,added_400,Medium,"Very active UPI, receives more than pays",4456,727,85.08,0.0,temporal richness,240.0,0.859
+customer_1775,CUST_HQP8QEX5GY,added_400,Medium,"Very active UPI, receives more than pays",2793,717,84.49,5.8,temporal richness,353.0,0.848
+customer_1776,CUST_HQPSRCM8SZ,first_250,High,"Very active UPI, receives more than pays",3329,720,90.16,0.0,temporal richness,150.0,0.879
+customer_1777,CUST_HQR9NQW1BB,first_250,High,"Very active UPI, receives more than pays",2067,686,93.69,2.65,temporal richness,500.0,0.833
+customer_1779,CUST_HQT95VKMK5,added_400,Medium,"Everyday UPI spenders, no regular organisation credit",2434,560,87.88,29.21,temporal richness,103.0,0.77
+customer_1786,CUST_HTGA5APRXE,first_250,High,Everyday UPI with monthly organisation credit (salary-like),2301,686,94.42,2.38,temporal richness,80.0,0.774
+customer_1789,CUST_HVJ5RPDJA0,added_400,Medium,"Everyday UPI spenders, no regular organisation credit",1299,581,88.5,0.0,history sufficiency,381.0,0.818
+customer_1790,CUST_HVTRC8ZRYE,added_400,High,Everyday UPI with monthly organisation credit (salary-like),3547,718,93.74,0.0,temporal richness,100.0,0.844
+customer_1792,CUST_HXH3TT1D12,added_400,High,Everyday UPI with monthly organisation credit (salary-like),1728,650,92.22,0.0,temporal richness,100.0,0.837
+customer_1799,CUST_J0CDS5PHRX,added_400,Medium,"Very active UPI, receives more than pays",3479,721,86.66,29.49,temporal richness,420.0,0.856
+customer_1803,CUST_J18JZPP56J,first_250,Medium,"Very active UPI, receives more than pays",2192,692,89.72,0.0,temporal richness,230.0,0.904
+customer_1805,CUST_J1SY79TXA5,added_400,Medium,"Very active UPI, receives more than pays",4563,728,88.27,14.16,temporal richness,180.0,0.841
+customer_1816,CUST_J6J1DZ70QQ,added_400,Medium,"Everyday UPI spenders, no regular organisation credit",1376,588,90.27,0.0,history sufficiency,100.0,0.869
+customer_1822,CUST_J7CK6PYP3K,first_250,High,Everyday UPI with monthly organisation credit (salary-like),1897,672,94.12,0.0,temporal richness,150.0,0.698
+customer_1825,CUST_J8K01D0CDD,added_400,High,Everyday UPI with monthly organisation credit (salary-like),2909,715,89.7,0.0,temporal richness,65.0,0.832
+customer_1837,CUST_JDEQMFZZXK,added_400,Medium,"High-value, bank-transfer mix",1252,566,83.04,10.1,history sufficiency,500.0,0.771
+customer_1839,CUST_JDZPXY11P6,first_250,High,Everyday UPI with monthly organisation credit (salary-like),2601,693,93.98,0.0,temporal richness,80.0,0.813
+customer_1866,CUST_JMWDPQP67H,added_400,Medium,"Very active UPI, receives more than pays",1781,662,85.45,21.52,temporal richness,100.0,0.82
+customer_1868,CUST_JN7CGBY3FA,added_400,Medium,"Very active UPI, receives more than pays",2685,711,89.14,26.29,low artifacts,440.0,0.777
+customer_1871,CUST_JQKRAZA9JP,first_250,Medium,"High-value, bank-transfer mix",1273,582,82.57,21.23,history sufficiency,300.0,0.778
+customer_1879,CUST_JV02GY6F0S,added_400,Medium,"Very active UPI, receives more than pays",4421,727,87.63,13.47,temporal richness,250.0,0.892
+customer_1886,CUST_JWHZWNF2GM,added_400,High,Everyday UPI with monthly organisation credit (salary-like),2665,703,89.88,0.0,temporal richness,150.0,0.78
+customer_1895,CUST_JZNAG257N8,first_250,Medium,"High-value, bank-transfer mix",2079,682,88.27,13.18,temporal richness,500.0,0.772
+customer_1896,CUST_JZWM64T690,added_400,High,"Very active UPI, receives more than pays",4038,725,86.65,9.35,temporal richness,231.0,0.887
+customer_1901,CUST_K17FDB08ZH,added_400,High,Everyday UPI with monthly organisation credit (salary-like),2551,699,90.72,6.51,temporal richness,150.0,0.793
+customer_1907,CUST_K2HF06N80Y,first_250,High,"Everyday UPI spenders, no regular organisation credit",3885,686,96.48,0.0,transaction diversity,50.0,0.873
+customer_1916,CUST_K4MWRPS4DD,added_400,High,"Everyday UPI spenders, no regular organisation credit",3713,685,89.3,0.0,temporal richness,100.0,0.831
+customer_1919,CUST_K51S62RPM6,added_400,Medium,Everyday UPI with monthly organisation credit (salary-like),1189,564,89.32,0.0,history sufficiency,190.0,0.797
+customer_1920,CUST_K5CK4QP3EJ,first_250,High,"Everyday UPI spenders, no regular organisation credit",2027,667,95.24,2.95,behavioural consistency,100.0,0.78
+customer_1921,CUST_K5XBEWNFZE,added_400,Low,"Very active UPI, receives more than pays",2271,694,86.09,2.38,temporal richness,108.0,0.864
+customer_1922,CUST_K6NTBY6DJ6,added_400,Medium,"Very active UPI, receives more than pays",2525,703,84.33,17.13,temporal richness,260.0,0.894
+customer_1930,CUST_K7NXG1EJW0,first_250,Medium,"Everyday UPI spenders, no regular organisation credit",4371,705,93.65,10.96,temporal richness,80.0,0.844
+customer_1934,CUST_K8G2D1BZ7K,added_400,Medium,"Everyday UPI spenders, no regular organisation credit",1708,639,87.48,3.26,temporal richness,100.0,0.726
+customer_1937,CUST_K9871BRM4Q,added_400,High,Everyday UPI with monthly organisation credit (salary-like),1828,668,91.24,5.97,temporal richness,190.0,0.793
+customer_1938,CUST_K9A5ZJWDN6,first_250,High,"Everyday UPI spenders, no regular organisation credit",2474,670,95.65,2.82,amount realism,50.0,0.851
+customer_1942,CUST_KA6Q22HFNJ,added_400,High,"Everyday UPI spenders, no regular organisation credit",2080,655,87.48,2.18,temporal richness,70.0,0.838
+customer_1962,CUST_KHQ95JZ0GD,added_400,High,Everyday UPI with monthly organisation credit (salary-like),1715,647,89.59,0.0,temporal richness,150.0,0.771
+customer_1968,CUST_KM1FTHGH85,first_250,High,"Very active UPI, receives more than pays",4330,720,92.97,3.92,temporal richness,100.0,0.823
+customer_1977,CUST_KNTTA08ZJE,first_250,High,"Everyday UPI spenders, no regular organisation credit",2471,677,95.0,0.0,transaction diversity,70.0,0.892
+customer_1979,CUST_KP1SEC9E5E,added_400,Medium,"Very active UPI, receives more than pays",2821,710,84.13,15.36,temporal richness,370.0,0.88
+customer_1993,CUST_KRZ2W2EVR2,added_400,High,"Everyday UPI spenders, no regular organisation credit",2201,672,91.44,0.0,temporal richness,100.0,0.724
+customer_1995,CUST_KTMJNAW2DH,first_250,High,"Everyday UPI spenders, no regular organisation credit",2803,664,93.39,2.0,temporal richness,50.0,0.863
+customer_1997,CUST_KV0KE98249,added_400,High,Everyday UPI with monthly organisation credit (salary-like),1782,657,91.82,0.0,temporal richness,149.0,0.834
+customer_2000,CUST_KWHR3VFA70,added_400,High,"Very active UPI, receives more than pays",1690,634,85.51,0.0,temporal richness,308.5,0.884
+customer_2005,CUST_KX68J7CHE7,first_250,Medium,"High-value, bank-transfer mix",2789,708,90.32,11.77,temporal richness,203.5,0.768
+customer_2018,CUST_M25W6AH6SN,added_400,Medium,"Very active UPI, receives more than pays",2339,700,87.67,18.46,temporal richness,440.0,0.855
+customer_2021,CUST_M39CRAKFH3,first_250,High,"Everyday UPI spenders, no regular organisation credit",1680,619,93.19,0.0,history sufficiency,150.0,0.878
+customer_2023,CUST_M3QXXY9144,added_400,Medium,"Everyday UPI spenders, no regular organisation credit",3876,712,89.85,16.58,temporal richness,80.0,0.846
+customer_2024,CUST_M3VT30VC6B,first_250,High,Everyday UPI with monthly organisation credit (salary-like),1885,658,94.06,0.0,temporal richness,100.0,0.827
+customer_2032,CUST_M65ZK3FFM9,first_250,High,Everyday UPI with monthly organisation credit (salary-like),2136,673,94.96,0.0,temporal richness,100.0,0.743
+customer_2038,CUST_M85XGQ57VV,added_400,Medium,"Very active UPI, receives more than pays",1275,572,81.29,25.97,history sufficiency,431.0,0.84
+customer_2042,CUST_M8WJACVVTE,first_250,Medium,"Cash and AePS users, little UPI",1339,602,80.62,12.12,history sufficiency,635.0,0.0
+customer_2045,CUST_M9XM6FNHCF,first_250,High,"Everyday UPI spenders, no regular organisation credit",2913,701,95.35,0.0,temporal richness,100.0,0.696
+customer_2047,CUST_MAHD90YGTR,added_400,High,"Everyday UPI spenders, no regular organisation credit",1993,652,91.84,0.0,temporal richness,50.0,0.901
+customer_2049,CUST_MBK8KBCYQK,first_250,High,"Everyday UPI spenders, no regular organisation credit",1847,638,92.94,4.17,history sufficiency,100.0,0.842
+customer_2052,CUST_MC1H7AZB6P,first_250,Medium,"High-value, bank-transfer mix",1050,544,84.45,2.51,history sufficiency,300.0,0.755
+customer_2057,CUST_MDT7PY870Z,added_400,High,"Everyday UPI spenders, no regular organisation credit",1708,642,89.37,0.0,temporal richness,150.0,0.849
+customer_2058,CUST_MFPF8EK9CR,first_250,High,Everyday UPI with monthly organisation credit (salary-like),2385,690,92.73,0.0,temporal richness,70.0,0.828
+customer_2059,CUST_MFPFK9RPK1,added_400,Medium,"High-value, bank-transfer mix",1236,571,83.66,4.44,history sufficiency,500.0,0.798
+customer_2061,CUST_MGJJVSAM95,added_400,Medium,"Very active UPI, receives more than pays",2097,674,86.84,20.57,transaction diversity,100.0,0.849
+customer_2067,CUST_MJW68HKEPR,added_400,Medium,"Everyday UPI spenders, no regular organisation credit",3144,624,88.1,20.7,temporal richness,200.0,0.77
+customer_2072,CUST_MKGA1KSFPP,added_400,Medium,"Very active UPI, receives more than pays",2107,685,86.04,12.78,temporal richness,300.0,0.855
+customer_2077,CUST_MN7E141FZ3,first_250,Low,"High-value, bank-transfer mix",4327,724,89.5,36.7,low artifacts,200.0,0.702
+customer_2102,CUST_MW52HXTHP6,added_400,Medium,"High-value, bank-transfer mix",1380,614,83.06,6.2,history sufficiency,300.0,0.823
+customer_2121,CUST_N2VD2BGJNB,added_400,Medium,"Everyday UPI spenders, no regular organisation credit",1458,510,86.48,0.0,history sufficiency,100.0,0.811
+customer_2123,CUST_N35GQRWJ9Y,first_250,High,"Very active UPI, receives more than pays",2507,702,90.18,0.0,temporal richness,254.5,0.881
+customer_2125,CUST_N37R2RFXNG,added_400,High,Everyday UPI with monthly organisation credit (salary-like),2363,695,92.24,0.0,temporal richness,112.5,0.846
+customer_2130,CUST_N5M0M775B9,added_400,Medium,"Very active UPI, receives more than pays",2747,705,85.84,1.96,temporal richness,200.0,0.896
+customer_2135,CUST_N7QP9DGXV5,added_400,Medium,"Very active UPI, receives more than pays",1919,672,88.14,8.45,temporal richness,424.0,0.845
+customer_2136,CUST_N7VEX4G49T,first_250,High,Everyday UPI with monthly organisation credit (salary-like),1894,653,92.46,0.0,temporal richness,100.0,0.801
+customer_2147,CUST_NDXREWFZA7,added_400,Medium,"Everyday UPI spenders, no regular organisation credit",1093,538,86.64,4.97,history sufficiency,300.0,0.7
+customer_2148,CUST_NEB8JQM86P,first_250,High,"Everyday UPI spenders, no regular organisation credit",2262,658,92.76,0.0,temporal richness,60.0,0.896
+customer_2153,CUST_NG3YC89JH9,added_400,High,"Everyday UPI spenders, no regular organisation credit",2523,668,91.5,0.0,temporal richness,71.985,0.88
+customer_2161,CUST_NHQHJK2GYF,added_400,High,"Very active UPI, receives more than pays",1951,661,88.35,2.76,temporal richness,265.0,0.866
+customer_2166,CUST_NK36NP8FEN,first_250,High,Everyday UPI with monthly organisation credit (salary-like),3315,716,94.45,0.0,temporal richness,70.0,0.862
+customer_2167,CUST_NKEN2ZHZPP,first_250,High,"Everyday UPI spenders, no regular organisation credit",2461,663,94.31,0.0,temporal richness,80.0,0.876
+customer_2168,CUST_NKSTG05TVE,added_400,Medium,"Very active UPI, receives more than pays",1681,659,85.87,3.23,temporal richness,268.0,0.896
+customer_2175,CUST_NPEH6M18XY,added_400,High,"Everyday UPI spenders, no regular organisation credit",4733,710,90.44,9.55,temporal richness,50.0,0.861
+customer_2176,CUST_NQ7CDWGZT1,first_250,Medium,"Mostly receives money, larger amounts (small trader-like)",1665,578,85.06,25.83,low artifacts,280.0,0.815
+customer_2177,CUST_NQF0DRV62P,first_250,High,"Everyday UPI spenders, no regular organisation credit",2752,670,93.6,2.56,temporal richness,60.0,0.882
+customer_2179,CUST_NR84QY3SA1,added_400,Medium,"Very active UPI, receives more than pays",3241,724,85.18,11.58,temporal richness,308.5,0.882
+customer_2180,CUST_NRACNW9V22,first_250,High,"Very active UPI, receives more than pays",2587,707,90.32,8.36,temporal richness,300.0,0.857
+customer_2182,CUST_NRJV8QXWE1,first_250,High,Everyday UPI with monthly organisation credit (salary-like),2093,677,93.62,0.0,temporal richness,100.0,0.795
+customer_2189,CUST_NTVAR480ED,first_250,High,"Everyday UPI spenders, no regular organisation credit",2773,675,93.14,0.0,temporal richness,100.0,0.877
+customer_2202,CUST_P08ZXY2JW9,first_250,High,Everyday UPI with monthly organisation credit (salary-like),3504,719,94.04,0.0,temporal richness,100.0,0.747
+customer_2206,CUST_P1B0845X68,first_250,High,"Everyday UPI spenders, no regular organisation credit",2505,688,95.71,0.0,amount realism,70.0,0.874
+customer_2207,CUST_P1EEQRW7N9,added_400,High,"Everyday UPI spenders, no regular organisation credit",2065,640,89.86,4.16,temporal richness,50.0,0.857
+customer_2208,CUST_P1ESEDPGPM,first_250,High,Everyday UPI with monthly organisation credit (salary-like),1813,667,93.05,0.0,behavioural consistency,100.0,0.78
+customer_2209,CUST_P1WTDXCWPE,added_400,Medium,Everyday UPI with monthly organisation credit (salary-like),1422,624,88.87,0.0,history sufficiency,220.0,0.747
+customer_2210,CUST_P27EX9BTTA,added_400,High,"Everyday UPI spenders, no regular organisation credit",2636,657,91.92,0.0,temporal richness,100.0,0.859
+customer_2216,CUST_P3YAB2P9BW,added_400,High,Everyday UPI with monthly organisation credit (salary-like),4758,716,92.33,0.0,temporal richness,80.0,0.822
+customer_2217,CUST_P43DJG48R9,added_400,Medium,"Everyday UPI spenders, no regular organisation credit",2937,681,91.52,12.09,temporal richness,100.0,0.826
+customer_2232,CUST_PB9G3W4GWR,first_250,High,"High-value, bank-transfer mix",2207,662,92.65,2.46,temporal richness,320.0,0.37
+customer_2236,CUST_PCGPCB823Z,first_250,Medium,"High-value, bank-transfer mix",1827,670,87.45,26.62,temporal richness,120.0,0.763
+customer_2252,CUST_PFS9Z8CBGN,first_250,High,"High-value, bank-transfer mix",1557,637,87.27,3.51,temporal richness,300.0,0.709
+customer_2253,CUST_PFXJ7K4D87,added_400,Medium,"Everyday UPI spenders, no regular organisation credit",1358,570,87.25,0.0,history sufficiency,100.0,0.82
+customer_2255,CUST_PGFAAQ19K6,added_400,High,"Everyday UPI spenders, no regular organisation credit",3084,679,90.61,1.6,temporal richness,100.0,0.88
+customer_2258,CUST_PHQTA4V1F7,added_400,High,"Very active UPI, receives more than pays",2453,700,87.43,8.81,temporal richness,200.0,0.87
+customer_2260,CUST_PHVPHJE1PX,added_400,Medium,Everyday UPI with monthly organisation credit (salary-like),2219,689,91.79,13.24,temporal richness,159.19,0.81
+customer_2261,CUST_PHZ5GPAYZW,added_400,High,"Very active UPI, receives more than pays",2758,705,86.89,0.0,temporal richness,120.0,0.889
+customer_2267,CUST_PKC388NW3J,added_400,High,"Everyday UPI spenders, no regular organisation credit",1838,628,90.72,3.0,temporal richness,150.0,0.906
+customer_2277,CUST_PQ2VFAK3WR,first_250,High,Everyday UPI with monthly organisation credit (salary-like),2617,709,95.06,0.0,temporal richness,148.0,0.835
+customer_2278,CUST_PQ7GW9NQ15,added_400,High,"Everyday UPI spenders, no regular organisation credit",2257,660,89.94,0.0,temporal richness,95.475,0.877
+customer_2279,CUST_PQK6GYYWQ9,added_400,Medium,"Everyday UPI spenders, no regular organisation credit",1424,609,87.77,5.16,history sufficiency,53.785,0.856
+customer_2281,CUST_PR08YDEF1V,first_250,High,Everyday UPI with monthly organisation credit (salary-like),3629,720,93.15,0.0,temporal richness,100.0,0.769
+customer_2283,CUST_PRAWHGZ3AN,first_250,High,"Everyday UPI spenders, no regular organisation credit",2912,705,91.68,0.0,temporal richness,74.0,0.858
+customer_2287,CUST_PRZE5N2H5G,added_400,High,"Everyday UPI spenders, no regular organisation credit",1682,606,87.33,5.33,temporal richness,200.0,0.871
+customer_2290,CUST_PTGTNQ8895,first_250,High,Everyday UPI with monthly organisation credit (salary-like),2314,697,95.78,0.0,temporal richness,158.5,0.789
+customer_2301,CUST_PYCVKT2T7G,added_400,Low,"Very active UPI, receives more than pays",3112,716,87.22,5.2,temporal richness,200.0,0.847
+customer_2302,CUST_PYJFK5E4E2,added_400,High,"Everyday UPI spenders, no regular organisation credit",3008,683,91.72,1.23,temporal richness,70.0,0.873
+customer_2305,CUST_PZKW0C9H24,added_400,High,Everyday UPI with monthly organisation credit (salary-like),2363,689,92.55,0.0,temporal richness,80.0,0.826
+customer_2308,CUST_Q01R3ASYDZ,added_400,High,Everyday UPI with monthly organisation credit (salary-like),1944,669,93.51,0.0,temporal richness,110.0,0.819
+customer_2313,CUST_Q198H4Q5VP,first_250,High,Everyday UPI with monthly organisation credit (salary-like),2198,689,93.19,2.5,temporal richness,177.0,0.787
+customer_2315,CUST_Q1N7826H22,added_400,Medium,Everyday UPI with monthly organisation credit (salary-like),1255,572,88.2,0.0,history sufficiency,143.0,0.846
+customer_2317,CUST_Q2W4XNDS86,added_400,High,Everyday UPI with monthly organisation credit (salary-like),2004,678,90.98,8.2,temporal richness,200.0,0.826
+customer_2320,CUST_Q3E00W0S23,first_250,High,Everyday UPI with monthly organisation credit (salary-like),1864,666,93.55,0.0,temporal richness,250.0,0.833
+customer_2321,CUST_Q4B9J18TED,first_250,High,Everyday UPI with monthly organisation credit (salary-like),3143,708,95.06,0.0,transaction diversity,80.0,0.873
+customer_2323,CUST_Q6PPFHB8HC,first_250,Medium,"High-value, bank-transfer mix",2144,687,90.83,10.44,temporal richness,355.0,0.81
+customer_2327,CUST_Q8KRJ7CCFX,first_250,Medium,"Mostly receives money, larger amounts (small trader-like)",1885,667,85.49,0.0,temporal richness,240.0,0.86
+customer_2330,CUST_Q985AK08H8,first_250,Low,"Mostly receives money, larger amounts (small trader-like)",1056,533,82.34,0.0,history sufficiency,301.0,0.798
+customer_2333,CUST_QAGBRP1ZBH,first_250,High,"Very active UPI, receives more than pays",2859,713,93.88,1.91,temporal richness,499.0,0.788
+customer_2341,CUST_QD854E1Y30,added_400,High,"Very active UPI, receives more than pays",1817,578,88.74,2.99,temporal richness,295.0,0.866
+customer_2348,CUST_QEFBM7BWGB,added_400,Medium,"Everyday UPI spenders, no regular organisation credit",1201,587,85.89,9.17,history sufficiency,625.0,0.799
+customer_2350,CUST_QF37JG5W48,added_400,High,Everyday UPI with monthly organisation credit (salary-like),2558,694,92.62,2.15,temporal richness,80.0,0.856
+customer_2353,CUST_QFHPNXNA5W,added_400,Low,"High-value, bank-transfer mix",1002,527,81.65,5.43,history sufficiency,100.0,0.785
+customer_2359,CUST_QHCP4TVJWA,first_250,High,"Very active UPI, receives more than pays",1557,632,87.97,0.0,temporal richness,500.0,0.869
+customer_2362,CUST_QJ5T2VE1E2,added_400,Medium,"Very active UPI, receives more than pays",3071,717,86.69,1.75,temporal richness,150.0,0.88
+customer_2374,CUST_QNM0WZGWF4,added_400,Medium,"Very active UPI, receives more than pays",3775,723,88.68,11.62,temporal richness,864.0,0.817
+customer_2382,CUST_QQTSRAXJM1,first_250,Medium,"High-value, bank-transfer mix",2113,683,87.23,20.66,temporal richness,900.0,0.814
+customer_2392,CUST_QWQC1VR1KV,added_400,Medium,"Everyday UPI spenders, no regular organisation credit",1529,619,88.93,0.0,history sufficiency,93.0,0.886
+customer_2395,CUST_QXMFC0R48D,first_250,High,Everyday UPI with monthly organisation credit (salary-like),3748,714,94.77,1.47,temporal richness,157.0,0.636
+customer_2401,CUST_R0HYVV4589,first_250,High,Everyday UPI with monthly organisation credit (salary-like),2701,705,94.09,0.0,temporal richness,130.0,0.807
+customer_2404,CUST_R1FKCD5G3Y,added_400,High,Everyday UPI with monthly organisation credit (salary-like),3847,724,90.48,4.24,temporal richness,100.0,0.79
+customer_2409,CUST_R3VH3DE9JK,added_400,Low,"Cash and AePS users, little UPI",1022,515,80.92,5.72,history sufficiency,103.0,0.412
+customer_2413,CUST_R4HWMJ50GF,added_400,High,"Everyday UPI spenders, no regular organisation credit",4476,696,92.75,7.28,temporal richness,50.0,0.855
+customer_2415,CUST_R4Y87H74D1,added_400,Medium,"Very active UPI, receives more than pays",2189,699,86.18,2.46,temporal richness,107.0,0.884
+customer_2417,CUST_R5H5MAS03V,first_250,High,Everyday UPI with monthly organisation credit (salary-like),2102,683,95.7,0.0,temporal richness,250.0,0.798
+customer_2424,CUST_R853XXR00Z,first_250,High,Everyday UPI with monthly organisation credit (salary-like),3356,698,93.36,0.0,temporal richness,81.0,0.79
+customer_2429,CUST_R9MJX8PY2B,added_400,High,Everyday UPI with monthly organisation credit (salary-like),1722,652,91.43,3.15,temporal richness,150.0,0.736
+customer_2431,CUST_RBPZJJ42SR,first_250,Medium,"Cash and AePS users, little UPI",1819,651,82.11,6.85,amount realism,400.0,0.006
+customer_2432,CUST_RBTJ2AEARN,first_250,Medium,"Mostly receives money, larger amounts (small trader-like)",1486,611,82.23,0.0,transaction diversity,399.0,0.808
+customer_2435,CUST_RD73YQKYK8,first_250,Medium,"Very active UPI, receives more than pays",3037,715,87.12,12.35,temporal richness,150.0,0.863
+customer_2437,CUST_RFDRQ5NZE5,added_400,Medium,"Everyday UPI spenders, no regular organisation credit",1359,588,88.14,0.0,history sufficiency,125.0,0.902
+customer_2444,CUST_RHHPRAJRKY,added_400,Medium,"High-value, bank-transfer mix",1073,555,81.79,0.0,history sufficiency,300.0,0.738
+customer_2445,CUST_RHSDKDZSG4,added_400,Medium,"Very active UPI, receives more than pays",1897,674,87.53,0.0,temporal richness,139.0,0.863
+customer_2446,CUST_RJ58EDQ149,added_400,Medium,"Very active UPI, receives more than pays",2470,706,88.15,11.06,temporal richness,584.0,0.81
+customer_2448,CUST_RJJTZXSN75,added_400,High,Everyday UPI with monthly organisation credit (salary-like),2770,719,88.01,7.87,temporal richness,100.0,0.834
+customer_2454,CUST_RM75MF7P9G,first_250,High,"Everyday UPI spenders, no regular organisation credit",2827,681,92.99,0.0,temporal richness,100.0,0.859
+customer_2457,CUST_RNA9G59W96,first_250,High,Everyday UPI with monthly organisation credit (salary-like),3778,716,94.25,1.45,temporal richness,100.0,0.753
+customer_2459,CUST_RNSZSP0N60,added_400,High,"Everyday UPI spenders, no regular organisation credit",2202,659,89.55,0.0,temporal richness,90.5,0.872
+customer_2463,CUST_RPPQQ7T70H,added_400,High,Everyday UPI with monthly organisation credit (salary-like),2036,681,92.6,0.0,temporal richness,110.0,0.787
+customer_2465,CUST_RRDP3Z09VR,first_250,High,"Very active UPI, receives more than pays",4096,724,91.14,2.63,temporal richness,300.0,0.85
+customer_2470,CUST_RV9AH30TE0,added_400,Low,Everyday UPI with monthly organisation credit (salary-like),3403,719,89.67,32.4,low artifacts,100.0,0.811
+customer_2471,CUST_RVMCQCMVH2,first_250,Medium,"Mostly receives money, larger amounts (small trader-like)",1951,668,80.77,17.03,temporal richness,300.0,0.821
+customer_2472,CUST_RX20QYG1J7,added_400,Medium,"Very active UPI, receives more than pays",4217,726,88.55,22.04,temporal richness,200.0,0.801
+customer_2482,CUST_S31TGR6B7K,first_250,Medium,"Very active UPI, receives more than pays",1916,664,88.5,2.87,temporal richness,200.0,0.839
+customer_2483,CUST_S3441PWCSK,first_250,High,"Very active UPI, receives more than pays",2898,715,91.29,2.47,transaction diversity,225.0,0.884
+customer_2505,CUST_SB0DF5XREV,added_400,High,"Everyday UPI spenders, no regular organisation credit",2149,650,89.37,0.0,temporal richness,100.0,0.841
+customer_2510,CUST_SCF01Q687G,added_400,Medium,"High-value, bank-transfer mix",1611,640,80.85,23.25,temporal richness,150.0,0.631
+customer_2512,CUST_SDMJKEVJJP,first_250,High,Everyday UPI with monthly organisation credit (salary-like),3809,719,93.17,0.0,temporal richness,70.0,0.793
+customer_2513,CUST_SEB66DW7BJ,first_250,Medium,"Very active UPI, receives more than pays",2786,708,89.76,21.25,temporal richness,300.0,0.822
+customer_2516,CUST_SEWZH1B8KQ,first_250,Medium,"Cash and AePS users, little UPI",1621,635,82.45,14.32,transaction diversity,346.5,0.489
+customer_2523,CUST_SHPG6JQCXH,added_400,Medium,"Everyday UPI spenders, no regular organisation credit",1077,538,88.34,0.99,history sufficiency,100.0,0.645
+customer_2533,CUST_SMH8D59VY3,added_400,High,Everyday UPI with monthly organisation credit (salary-like),2518,693,91.64,1.78,temporal richness,80.0,0.808
+customer_2539,CUST_SQ4JDD2XQ4,added_400,Medium,"Very active UPI, receives more than pays",1820,664,85.21,8.92,temporal richness,310.5,0.86
+customer_2540,CUST_SQBP5A48NZ,added_400,Low,"Very active UPI, receives more than pays",2548,706,85.07,33.98,temporal richness,400.0,0.817
+customer_2548,CUST_SVGARQE3B2,added_400,High,Everyday UPI with monthly organisation credit (salary-like),3755,718,89.68,0.0,temporal richness,122.0,0.814
+customer_2549,CUST_SW3N8GCY5K,first_250,High,"Everyday UPI spenders, no regular organisation credit",2240,684,93.15,2.45,temporal richness,77.0,0.897
+customer_2553,CUST_SX9H2WTZR6,first_250,Medium,Everyday UPI with monthly organisation credit (salary-like),3979,727,93.23,0.0,temporal richness,150.0,0.768
+customer_2554,CUST_SXCK4269GG,added_400,High,"Everyday UPI spenders, no regular organisation credit",2751,661,89.11,0.0,temporal richness,70.0,0.878
+customer_2558,CUST_SZ1QK5BYFW,added_400,High,"Everyday UPI spenders, no regular organisation credit",1863,661,88.36,3.15,temporal richness,69.0,0.874
+customer_2563,CUST_T0HAZTZ14W,added_400,High,Everyday UPI with monthly organisation credit (salary-like),2333,704,92.79,0.0,temporal richness,100.0,0.821
+customer_2565,CUST_T12J5TFKXA,first_250,Medium,"Very active UPI, receives more than pays",4513,730,89.77,20.5,temporal richness,300.0,0.831
+customer_2577,CUST_T51FB9S2BN,first_250,High,"Everyday UPI spenders, no regular organisation credit",2347,659,97.14,0.0,transaction diversity,100.0,0.857
+customer_2579,CUST_T58WQ5X01R,added_400,High,Everyday UPI with monthly organisation credit (salary-like),1888,675,91.11,2.91,temporal richness,300.0,0.836
+customer_2582,CUST_T6YY3PEEAJ,added_400,Medium,Everyday UPI with monthly organisation credit (salary-like),2616,555,90.21,0.0,temporal richness,70.0,0.766
+customer_2588,CUST_T9FTKX7H34,added_400,High,"Very active UPI, receives more than pays",2317,693,89.14,2.33,temporal richness,373.0,0.861
+customer_2597,CUST_TCG2J78XR3,first_250,High,"Very active UPI, receives more than pays",2344,702,92.65,6.93,temporal richness,298.0,0.88
+customer_2605,CUST_TDYKVAY18W,first_250,High,"Everyday UPI spenders, no regular organisation credit",2254,650,92.36,1.67,temporal richness,100.0,0.751
+customer_2613,CUST_TFVRRJKKMX,added_400,High,Everyday UPI with monthly organisation credit (salary-like),2131,688,91.31,0.0,temporal richness,300.0,0.756
+customer_2615,CUST_TG9N7M2GVC,first_250,High,"Everyday UPI spenders, no regular organisation credit",2190,674,94.36,0.0,temporal richness,100.0,0.842
+customer_2627,CUST_TK45WA7HB3,added_400,Medium,Everyday UPI with monthly organisation credit (salary-like),2006,681,88.64,2.73,temporal richness,150.0,0.837
+customer_2628,CUST_TKHNQ2VT3R,added_400,High,Everyday UPI with monthly organisation credit (salary-like),1884,668,89.42,2.91,temporal richness,100.0,0.8
+customer_2634,CUST_TMR2TSRKBX,added_400,High,"Very active UPI, receives more than pays",2269,695,85.76,0.0,temporal richness,300.0,0.857
+customer_2639,CUST_TNWQ8W338V,added_400,Medium,"Very active UPI, receives more than pays",2637,703,88.9,10.31,temporal richness,354.0,0.865
+customer_2640,CUST_TPD18CHR7G,added_400,Medium,"Everyday UPI spenders, no regular organisation credit",1323,598,87.57,8.22,history sufficiency,140.0,0.825
+customer_2641,CUST_TPDEF2YH8H,added_400,Medium,Everyday UPI with monthly organisation credit (salary-like),4093,725,90.16,26.63,temporal richness,274.88,0.771
+customer_2642,CUST_TPP3YC1F4S,added_400,High,Everyday UPI with monthly organisation credit (salary-like),3025,710,89.15,0.0,temporal richness,100.0,0.823
+customer_2643,CUST_TPQSZG0M5Y,first_250,High,Everyday UPI with monthly organisation credit (salary-like),2790,707,94.83,0.0,transaction diversity,70.0,0.863
+customer_2644,CUST_TPRRVKHVMQ,added_400,High,"Everyday UPI spenders, no regular organisation credit",1995,660,91.73,0.0,temporal richness,70.0,0.845
+customer_2647,CUST_TRFWB2GJ0W,added_400,Medium,Everyday UPI with monthly organisation credit (salary-like),1279,587,89.07,0.0,history sufficiency,132.0,0.786
+customer_2654,CUST_TTEJ18ZE98,added_400,Medium,"Very active UPI, receives more than pays",3827,726,86.53,12.61,transaction diversity,133.0,0.832
+customer_2656,CUST_TW5SYZ77D1,first_250,Medium,"Very active UPI, receives more than pays",2088,694,90.63,13.04,temporal richness,610.0,0.845
+customer_2665,CUST_TXP9SZXVM7,first_250,High,Everyday UPI with monthly organisation credit (salary-like),2881,706,93.92,0.0,temporal richness,100.0,0.767
+customer_2667,CUST_TZ8G4BD4R8,first_250,Medium,"High-value, bank-transfer mix",1218,572,86.5,4.45,history sufficiency,300.0,0.79
+customer_2670,CUST_V03ZVYA7KJ,first_250,Medium,"Cash and AePS users, little UPI",1421,578,83.06,7.73,history sufficiency,600.0,0.052
+customer_2702,CUST_VAM0N8SGX6,first_250,Medium,"Cash and AePS users, little UPI",1280,604,83.23,0.0,history sufficiency,1000.0,0.017
+customer_2705,CUST_VB9RB4KH9C,added_400,Medium,"Very active UPI, receives more than pays",3680,721,85.04,10.24,temporal richness,200.0,0.863
+customer_2709,CUST_VC158Z8S5V,first_250,High,Everyday UPI with monthly organisation credit (salary-like),3773,713,93.39,1.44,temporal richness,100.0,0.827
+customer_2715,CUST_VDAPNEDWRW,added_400,High,Everyday UPI with monthly organisation credit (salary-like),2930,708,92.85,0.0,temporal richness,100.0,0.788
+customer_2717,CUST_VDD9DM7183,added_400,High,Everyday UPI with monthly organisation credit (salary-like),2047,679,92.48,0.0,transaction diversity,100.0,0.804
+customer_2720,CUST_VE2M1DZT5Z,added_400,High,"Everyday UPI spenders, no regular organisation credit",2053,656,87.78,2.66,temporal richness,100.0,0.875
+customer_2723,CUST_VEYJ4S234H,first_250,High,"Very active UPI, receives more than pays",4731,729,91.78,3.41,temporal richness,150.0,0.85
+customer_2724,CUST_VF2KA6189V,added_400,Medium,"Everyday UPI spenders, no regular organisation credit",1344,578,89.52,0.0,history sufficiency,100.0,0.859
+customer_2725,CUST_VF3HE3BVVV,added_400,Medium,"High-value, bank-transfer mix",1107,546,81.46,24.11,history sufficiency,160.0,0.742
+customer_2727,CUST_VG9Q5SHWPT,added_400,Medium,"Very active UPI, receives more than pays",1516,620,88.1,10.83,history sufficiency,499.0,0.813
+customer_2728,CUST_VG9WC1QVKC,added_400,Medium,"Very active UPI, receives more than pays",1413,614,85.14,19.77,temporal richness,470.0,0.815
+customer_2729,CUST_VGNNG48VZE,first_250,Medium,"High-value, bank-transfer mix",2377,696,88.47,29.81,low artifacts,472.0,0.752
+customer_2734,CUST_VHZ9RZGVET,first_250,High,"Everyday UPI spenders, no regular organisation credit",4150,702,92.26,0.0,temporal richness,56.0,0.835
+customer_2737,CUST_VJ9M5M6W7C,first_250,High,"Everyday UPI spenders, no regular organisation credit",2613,669,93.88,0.0,temporal richness,100.0,0.895
+customer_2739,CUST_VK3Z45CDVC,first_250,Medium,"High-value, bank-transfer mix",1542,632,87.7,10.6,temporal richness,500.0,0.858
+customer_2742,CUST_VKNK4KR08Q,added_400,High,"Very active UPI, receives more than pays",1711,657,88.04,6.27,temporal richness,372.5,0.886
+customer_2744,CUST_VMGNRRWFDS,added_400,High,Everyday UPI with monthly organisation credit (salary-like),1956,647,90.2,0.0,temporal richness,180.0,0.723
+customer_2751,CUST_VNVEQ5QHP1,added_400,Medium,"Everyday UPI spenders, no regular organisation credit",1428,573,89.61,0.0,history sufficiency,59.0,0.848
+customer_2753,CUST_VPWVQ2GHD4,first_250,High,Everyday UPI with monthly organisation credit (salary-like),2387,689,94.1,0.0,temporal richness,100.0,0.793
+customer_2768,CUST_VWGEFRF0WK,added_400,Medium,"Very active UPI, receives more than pays",2137,689,89.47,12.77,temporal richness,500.0,0.822
+customer_2772,CUST_VX8JAVC6TG,added_400,High,Everyday UPI with monthly organisation credit (salary-like),1616,642,89.66,0.0,temporal richness,135.5,0.784
+customer_2790,CUST_W4JEXAYB74,added_400,High,Everyday UPI with monthly organisation credit (salary-like),2137,679,92.11,5.75,temporal richness,100.0,0.801
+customer_2797,CUST_W8F8J8YKPE,added_400,High,Everyday UPI with monthly organisation credit (salary-like),2400,687,92.0,0.0,temporal richness,57.0,0.789
+customer_2799,CUST_WA5JYWWC70,first_250,High,"Everyday UPI spenders, no regular organisation credit",3096,707,94.72,0.0,temporal richness,65.0,0.816
+customer_2803,CUST_WB80WZFGTH,added_400,Medium,"Everyday UPI spenders, no regular organisation credit",2167,660,90.37,0.0,temporal richness,200.0,0.825
+customer_2804,CUST_WC8TT4TJTW,added_400,Medium,"Everyday UPI spenders, no regular organisation credit",1543,613,89.58,0.0,history sufficiency,100.0,0.894
+customer_2808,CUST_WE0X9P35D9,first_250,Medium,"Cash and AePS users, little UPI",1935,660,85.26,14.04,transaction diversity,1000.0,0.003
+customer_2809,CUST_WEA4J204WQ,added_400,High,"Everyday UPI spenders, no regular organisation credit",4049,673,92.11,0.69,temporal richness,50.0,0.859
+customer_2837,CUST_WPG2PKA2VE,first_250,High,"Very active UPI, receives more than pays",4590,729,89.78,2.34,temporal richness,100.0,0.856
+customer_2839,CUST_WQ543V7405,first_250,Medium,"High-value, bank-transfer mix",2387,684,91.17,18.3,temporal richness,200.0,0.8
+customer_2840,CUST_WQ6E9APP3F,first_250,Medium,"High-value, bank-transfer mix",1314,578,85.49,4.12,history sufficiency,349.0,0.724
+customer_2856,CUST_WWM12ZKPX3,first_250,High,"Everyday UPI spenders, no regular organisation credit",2423,664,92.44,1.65,temporal richness,100.0,0.801
+customer_2857,CUST_WWT6SKCW7P,added_400,High,"Everyday UPI spenders, no regular organisation credit",2092,634,88.86,0.0,temporal richness,77.5,0.874
+customer_2861,CUST_WYKK7CV6C2,first_250,Medium,"Mostly receives money, larger amounts (small trader-like)",1430,555,83.46,0.0,temporal richness,246.0,0.832
+customer_2868,CUST_X0RGP00QG3,added_400,High,Everyday UPI with monthly organisation credit (salary-like),3379,715,92.58,0.0,temporal richness,139.0,0.745
+customer_2869,CUST_X15Q3N9BRF,added_400,High,Everyday UPI with monthly organisation credit (salary-like),2200,690,91.28,0.0,temporal richness,100.0,0.812
+customer_2872,CUST_X26G0K8VGF,first_250,High,Everyday UPI with monthly organisation credit (salary-like),2035,687,93.46,0.0,temporal richness,150.0,0.849
+customer_2873,CUST_X2MS3ZAXCJ,first_250,High,"Very active UPI, receives more than pays",4107,649,92.47,1.32,temporal richness,250.0,0.868
+customer_2881,CUST_X4GNMSX6FS,added_400,High,Everyday UPI with monthly organisation credit (salary-like),3495,719,90.21,1.57,temporal richness,69.0,0.805
+customer_2883,CUST_X5EGDTP6N2,first_250,High,"Very active UPI, receives more than pays",4017,721,92.76,8.13,temporal richness,298.5,0.832
+customer_2889,CUST_X80HQ9JFMW,added_400,Medium,"Very active UPI, receives more than pays",3876,723,84.54,1.39,temporal richness,146.0,0.875
+customer_2890,CUST_X8FMGM5YAP,first_250,High,"Everyday UPI spenders, no regular organisation credit",1991,658,93.79,0.0,temporal richness,79.0,0.826
+customer_2893,CUST_X9T8J058TX,added_400,High,"Everyday UPI spenders, no regular organisation credit",1680,657,88.81,0.6,temporal richness,50.0,0.783
+customer_2903,CUST_XE4DN6R4Y9,added_400,High,Everyday UPI with monthly organisation credit (salary-like),1700,554,88.5,6.41,history sufficiency,122.0,0.796
+customer_2915,CUST_XJXVFSSBSG,added_400,High,"Everyday UPI spenders, no regular organisation credit",3921,697,92.28,0.1,temporal richness,100.0,0.838
+customer_2920,CUST_XMWNPVPNFF,added_400,High,"Everyday UPI spenders, no regular organisation credit",1902,632,87.99,0.0,temporal richness,100.0,0.873
+customer_2935,CUST_XSD16ER339,first_250,Medium,"Mostly receives money, larger amounts (small trader-like)",2269,694,85.8,9.48,temporal richness,185.0,0.846
+customer_2940,CUST_XVGCVE5WZ6,first_250,High,"High-value, bank-transfer mix",1546,640,88.42,7.1,temporal richness,249.0,0.768
+customer_2949,CUST_Y0TZH1S7VC,first_250,Medium,"Mostly receives money, larger amounts (small trader-like)",2279,685,86.02,21.29,temporal richness,147.0,0.843
+customer_2951,CUST_Y190XXNDHJ,added_400,Medium,"Everyday UPI spenders, no regular organisation credit",4321,707,89.35,17.2,temporal richness,70.0,0.815
+customer_2952,CUST_Y1KX7T61YV,added_400,Medium,"Very active UPI, receives more than pays",2903,714,84.78,13.01,temporal richness,340.0,0.867
+customer_2953,CUST_Y25YRYE727,first_250,High,Everyday UPI with monthly organisation credit (salary-like),2537,705,94.27,0.0,temporal richness,117.0,0.762
+customer_2955,CUST_Y2MPYRK0P3,first_250,High,"Very active UPI, receives more than pays",1948,680,92.02,2.78,temporal richness,300.0,0.836
+customer_2966,CUST_Y57G9K0WNZ,first_250,Low,"High-value, bank-transfer mix",2899,712,86.65,39.21,low artifacts,250.0,0.815
+customer_2970,CUST_Y5V10WAC60,first_250,High,Everyday UPI with monthly organisation credit (salary-like),3074,706,93.67,0.0,temporal richness,100.0,0.783
+customer_2972,CUST_Y6GY4B76FA,added_400,High,"Very active UPI, receives more than pays",2737,716,88.83,0.0,temporal richness,175.0,0.864
+customer_2976,CUST_Y7MN8MW5HS,added_400,High,Everyday UPI with monthly organisation credit (salary-like),1908,682,90.7,5.7,temporal richness,180.0,0.729
+customer_2980,CUST_Y960QZT3N7,added_400,Medium,"Very active UPI, receives more than pays",2634,705,85.72,22.67,temporal richness,200.0,0.83
+customer_2981,CUST_Y9EMTR6WZC,added_400,High,"Everyday UPI spenders, no regular organisation credit",2634,565,91.75,0.0,history sufficiency,70.0,0.832
+customer_2982,CUST_Y9P8N51ZDT,added_400,Medium,"High-value, bank-transfer mix",1334,600,81.54,0.0,temporal richness,750.0,0.853
+customer_2984,CUST_YAVHF5AGSW,first_250,Medium,"High-value, bank-transfer mix",2074,673,93.46,10.48,temporal richness,1000.0,0.766
+customer_2986,CUST_YBRECNC3X8,added_400,Low,"High-value, bank-transfer mix",1428,624,82.32,38.84,low artifacts,460.0,0.823
+customer_2987,CUST_YC0NV75C75,added_400,High,"Everyday UPI spenders, no regular organisation credit",3383,591,91.4,0.0,temporal richness,94.0,0.818
+customer_2988,CUST_YC9QA7YPF4,first_250,High,Everyday UPI with monthly organisation credit (salary-like),3486,716,94.45,1.57,temporal richness,100.0,0.871
+customer_2989,CUST_YC9T4NMBAQ,added_400,High,Everyday UPI with monthly organisation credit (salary-like),3524,715,91.73,7.24,temporal richness,110.0,0.856
+customer_2993,CUST_YCPDGENWJB,first_250,High,Everyday UPI with monthly organisation credit (salary-like),3031,713,93.37,0.0,temporal richness,100.0,0.862
+customer_2996,CUST_YDEBNV8BZ4,first_250,High,Everyday UPI with monthly organisation credit (salary-like),3651,698,94.9,0.0,temporal richness,110.0,0.808
+customer_2999,CUST_YEKDPPB5N7,added_400,Medium,Everyday UPI with monthly organisation credit (salary-like),1514,631,89.1,3.65,history sufficiency,200.0,0.807
